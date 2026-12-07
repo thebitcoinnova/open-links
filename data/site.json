@@ -4,7 +4,7 @@
   "custom": {
     "preset": "default"
   },
-  "description": "Host of Bitcoin Nova Podcast | X Community Leader",
+  "description": "Real people. Real conviction. Real Bitcoin journeys.",
   "sharing": {
     "vcard": {
       "enabled": true,
@@ -12,15 +12,19 @@
       "fields": {
         "email": "TheBitcoinNova@gmail.com",
         "organization": "The Bitcoin Nova",
-        "title": "Host of Bitcoin Nova Podcast",
-        "role": "Bitcoin educator, podcast host, and community builder",
+        "title": "The Bitcoin Nova Podcast",
+        "role": "Head of Community at Conduit",
         "note": "X Community Leader"
       },
       "include": {
         "photo": true,
         "profileUrl": true,
-        "linkIds": ["the-bitcoin-nova", "youtube", "x", "the-bitcoin-nova-x"],
+        "linkIds": ["youtube", "x", "the-bitcoin-nova-x"],
         "customUrls": [
+          {
+            "label": "Website",
+            "url": "https://bitcoinnova.store/"
+          },
           {
             "label": "Spotify",
             "url": "https://open.spotify.com/show/TheBitcoinNova"
@@ -41,17 +45,17 @@
     "seo": {
       "canonicalBaseUrl": "https://links.thebitcoinnova.com/",
       "defaults": {
-        "description": "Host of Bitcoin Nova Podcast, Bitcoin educator, and community leader sharing shows, links, and projects.",
-        "title": "Staci Costopoulos | Bitcoin educator, podcast host, and community builder"
+        "description": "Staci Costopoulos — Host of The Bitcoin Nova Podcast, co-host of Conduit Open Bazaar and The Hive Minded Podcast, and Head of Community at conduit.market.",
+        "title": "The Bitcoin Nova Podcast"
       },
       "socialImageFallback": "/generated/seo/social-preview.png"
     }
   },
   "theme": {
-    "active": "sleek",
-    "available": ["sleek", "daybreak", "sleek-emerald", "sleek-mono"]
+    "active": "bitcoin-nova",
+    "available": ["bitcoin-nova", "sleek", "daybreak", "sleek-emerald", "sleek-mono"]
   },
-  "title": "Staci Costopoulos | OpenLinks",
+  "title": "The Bitcoin Nova Podcast",
   "ui": {
     "compositionMode": "balanced",
     "density": "medium",
@@ -69,8 +73,20 @@
     "groupingStyle": "subtle",
     "linkTarget": "new-tab-external",
     "modePolicy": "dark-toggle",
+    "profileHeaderAlignment": "center",
     "profileRichness": "rich",
     "targetSize": "comfortable",
+    "typography": {
+      "themes": {
+        "bitcoin-nova": {
+          "fontBody": "\"Outfit\", \"Avenir Next\", \"Segoe UI\", sans-serif",
+          "fontDisplay": "\"Outfit\", \"Avenir Next\", \"Segoe UI\", sans-serif",
+          "lineHeightTitle": "1.05",
+          "sizeTitle": "clamp(1.55rem, 4.8vw, 2.65rem)",
+          "trackingSectionHeading": "0.14em"
+        }
+      }
+    },
     "typographyScale": "fixed"
   }
 }

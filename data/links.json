@@ -3,24 +3,29 @@
   "custom": {},
   "groups": [
     {
-      "id": "watch-listen",
-      "label": "Watch, Listen, and Follow",
+      "id": "my-shows",
+      "label": "My Shows",
       "order": 0
     },
     {
-      "id": "community-partners",
-      "label": "Community & Partners",
+      "id": "follow-me",
+      "label": "Follow Me",
       "order": 1
     },
     {
-      "id": "projects-brands",
-      "label": "Projects & Brands",
+      "id": "conduit",
+      "label": "Conduit",
       "order": 2
     },
     {
-      "id": "support-contact",
-      "label": "Support & Contact",
+      "id": "book-the-show",
+      "label": "Book the Show",
       "order": 3
+    },
+    {
+      "id": "bitcoin-tools",
+      "label": "Bitcoin Tools & Referrals",
+      "order": 4
     }
   ],
   "links": [
@@ -33,22 +38,7 @@
         }
       },
       "enabled": true,
-      "group": "projects-brands",
-      "id": "the-bitcoin-nova",
-      "label": "The Bitcoin Nova",
-      "type": "rich",
-      "url": "https://bitcoinnova.store/"
-    },
-    {
-      "custom": {
-        "import": {
-          "importedAt": "2026-03-18T11:24:40.180Z",
-          "kind": "linktree",
-          "sourceUrl": "https://linktr.ee/XSTACI"
-        }
-      },
-      "enabled": true,
-      "group": "projects-brands",
+      "group": "bitcoin-tools",
       "id": "home-bitcoin-black-sheep",
       "label": "Home - Bitcoin Black Sheep",
       "type": "rich",
@@ -63,18 +53,30 @@
         }
       },
       "enabled": true,
-      "group": "watch-listen",
+      "group": "my-shows",
       "id": "live-with-the-hive-podcast",
-      "label": "Hive Minded YouTube",
+      "label": "The Hive Minded Podcast on YouTube",
       "metadata": {
-        "profileDescription": "Hive Minded is Staci Costopoulos's Bitcoin roundtable and reaction channel, built around live hangs, sharp commentary, laughter, and group energy with people deep in the Bitcoin space. It extends The Bitcoin Nova ecosystem with raw conversation, community signal, and grassroots connection instead of polished talking points."
+        "description": "Hive Minded is Staci Costopoulos's Bitcoin roundtable and reaction channel, built around live hangs, sharp commentary, laughter, and group energy with people deep in the Bitcoin space. It extends The Bitcoin Nova ecosystem with raw conversation, community signal, and grassroots connection instead of polished talking points.",
+        "descriptionSource": "manual",
+        "handle": "hiveminded21",
+        "image": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
+        "profileDescription": "Hive Minded is Staci Costopoulos's Bitcoin roundtable and reaction channel, built around live hangs, sharp commentary, laughter, and group energy with people deep in the Bitcoin space. It extends The Bitcoin Nova ecosystem with raw conversation, community signal, and grassroots connection instead of polished talking points.",
+        "profileImage": "/profile-photos/hive-minded-youtube.jpg",
+        "sourceLabel": "youtube.com",
+        "subscribersCount": 653,
+        "subscribersCountRaw": "653 subscribers",
+        "title": "The Hive Minded Podcast on YouTube"
       },
       "type": "rich",
-      "url": "https://www.youtube.com/@HiveMinded21"
+      "url": "https://www.youtube.com/@hiveminded21",
+      "enrichment": {
+        "enabled": false
+      }
     },
     {
       "enabled": true,
-      "group": "watch-listen",
+      "group": "my-shows",
       "id": "fountain",
       "label": "Fountain",
       "type": "rich",
@@ -89,7 +91,7 @@
         }
       },
       "enabled": true,
-      "group": "projects-brands",
+      "group": "bitcoin-tools",
       "id": "satoshoes",
       "label": "Satoshoes",
       "type": "rich",
@@ -104,7 +106,7 @@
         }
       },
       "enabled": true,
-      "group": "projects-brands",
+      "group": "bitcoin-tools",
       "id": "the-bitcoin-adviser-the-bitcoin-nova",
       "label": "The Bitcoin Adviser - The Bitcoin Nova",
       "type": "rich",
@@ -119,7 +121,7 @@
         }
       },
       "enabled": true,
-      "group": "projects-brands",
+      "group": "bitcoin-tools",
       "id": "home-microseed",
       "label": "Home - MicroSeed",
       "referral": {
@@ -136,7 +138,7 @@
     },
     {
       "enabled": true,
-      "group": "projects-brands",
+      "group": "bitcoin-tools",
       "id": "the-bitcoin-way",
       "label": "The Bitcoin Way",
       "type": "rich",
@@ -144,7 +146,7 @@
     },
     {
       "enabled": true,
-      "group": "projects-brands",
+      "group": "bitcoin-tools",
       "id": "altair-tech",
       "label": "Altair Tech",
       "referral": {
@@ -161,7 +163,7 @@
     },
     {
       "enabled": true,
-      "group": "projects-brands",
+      "group": "bitcoin-tools",
       "id": "bitcoin-sovryn",
       "label": "Bitcoin Sovryn",
       "referral": {
@@ -177,6 +179,15 @@
       "url": "https://bitcoinsovryn.com/"
     },
     {
+      "enabled": true,
+      "group": "conduit",
+      "id": "conduit",
+      "label": "Conduit",
+      "description": "Head of Community at Conduit",
+      "type": "rich",
+      "url": "https://conduit.market"
+    },
+    {
       "custom": {
         "import": {
           "importedAt": "2026-03-18T11:24:40.180Z",
@@ -185,7 +196,7 @@
         }
       },
       "enabled": true,
-      "group": "community-partners",
+      "group": "bitcoin-tools",
       "id": "club-orange",
       "label": "Club Orange",
       "metadata": {
@@ -206,58 +217,16 @@
           "importedAt": "2026-03-18T11:24:40.180Z",
           "kind": "linktree",
           "sourceUrl": "https://linktr.ee/XSTACI"
-        }
-      },
-      "enabled": true,
-      "enrichment": {
-        "enabled": false
-      },
-      "group": "watch-listen",
-      "id": "audible-the-bitcoin-nova-podcast",
-      "label": "Audible: The Bitcoin Nova Podcast",
-      "metadata": {
-        "description": "Staci hosts grounded conversations about Bitcoin, communities, culture, and the people building a better future.",
-        "image": "https://m.media-amazon.com/images/I/51kpmcJOswL._SL10_UR1600,800_CR200,50,1200,630_CLa%7C1200,630%7C51kpmcJOswL.jpg%7C0,0,1200,630+82,82,465,465_PJAdblSocialShare-Gradientoverlay-largeasin-0to70,TopLeft,0,0_PJAdblSocialShare-AudibleLogo-Large,TopLeft,600,270_OU01_ZBLISTENING%20ON,617,216,52,500,AudibleSansMd,30,255,255,255_PJAdblSocialShare-PodcastIcon-Small,TopLeft,1094,50.jpg",
-        "sourceLabel": "www.audible.com",
-        "title": "The Bitcoin Nova Podcast"
-      },
-      "type": "rich",
-      "url": "https://www.audible.com/pd/B0DZJV461D?source_code=ASSORAP0511160006&share_location=podcast_show_detail"
-    },
-    {
-      "custom": {
-        "import": {
-          "importedAt": "2026-03-18T11:24:40.180Z",
-          "kind": "linktree",
-          "sourceUrl": "https://linktr.ee/XSTACI"
-        }
-      },
-      "enabled": true,
-      "group": "watch-listen",
-      "id": "the-bitcoin-nova-podcast-on-amazon-music",
-      "label": "The Bitcoin Nova Podcast on Amazon Music",
-      "metadata": {
-        "description": "Staci hosts grounded conversations about Bitcoin, communities, culture, and the people building a better future.",
-        "image": "https://m.media-amazon.com/images/I/51kpmcJOswL._SL10_UR1600,800_CR200,50,1200,630_CLa%7C1200,630%7C51kpmcJOswL.jpg%7C0,0,1200,630+82,82,465,465_PJAdblSocialShare-Gradientoverlay-largeasin-0to70,TopLeft,0,0_PJAdblSocialShare-AudibleLogo-Large,TopLeft,600,270_OU01_ZBLISTENING%20ON,617,216,52,500,AudibleSansMd,30,255,255,255_PJAdblSocialShare-PodcastIcon-Small,TopLeft,1094,50.jpg",
-        "sourceLabel": "music.amazon.com",
-        "title": "The Bitcoin Nova Podcast"
-      },
-      "type": "rich",
-      "url": "https://music.amazon.com/podcasts/9d4d6b00-3b5f-4bfa-93d6-b40bf4e12a69/the-bitcoin-nova-podcast"
-    },
-    {
-      "custom": {
-        "import": {
-          "importedAt": "2026-03-18T11:24:40.180Z",
-          "kind": "linktree",
-          "sourceUrl": "https://linktr.ee/XSTACI"
+        },
+        "quickLinks": {
+          "iconOnly": true
         }
       },
       "enabled": true,
       "enrichment": {
         "enabled": true
       },
-      "group": "watch-listen",
+      "group": "my-shows",
       "id": "rumble",
       "label": "RUMBLE",
       "metadata": {
@@ -271,27 +240,6 @@
       "url": "https://rumble.com/c/c-7752998"
     },
     {
-      "enabled": true,
-      "group": "support-contact",
-      "id": "tip-staci",
-      "label": "Tip Staci",
-      "payment": {
-        "effects": {
-          "enabled": false
-        },
-        "rails": [
-          {
-            "address": "xstac1@strike.me",
-            "id": "strike",
-            "label": "Strike",
-            "rail": "lightning"
-          }
-        ]
-      },
-      "type": "payment",
-      "url": "lightning:xstac1@strike.me"
-    },
-    {
       "custom": {
         "import": {
           "importedAt": "2026-03-18T11:24:40.180Z",
@@ -300,7 +248,7 @@
         }
       },
       "enabled": true,
-      "group": "support-contact",
+      "group": "book-the-show",
       "id": "bookings-thebitcoinnova-gmail-com",
       "label": "bookings.thebitcoinnova@gmail.com",
       "type": "simple",
@@ -314,15 +262,38 @@
         }
       },
       "enabled": true,
-      "group": "watch-listen",
+      "group": "my-shows",
       "id": "youtube",
-      "label": "Staci Nova YouTube",
+      "label": "The Bitcoin Nova YouTube",
       "type": "rich",
-      "url": "https://www.youtube.com/@StaciNova"
+      "url": "https://www.youtube.com/@TheBitcoinNova"
     },
     {
       "enabled": true,
-      "group": "watch-listen",
+      "enrichment": {
+        "enabled": false
+      },
+      "group": "my-shows",
+      "id": "conduit-open-bazaar-youtube",
+      "label": "Conduit Open Bazaar on YouTube",
+      "metadata": {
+        "description": "Conduit Open Bazaar is an open conversation about building the future of commerce.",
+        "descriptionSource": "manual",
+        "handle": "conduitmarket",
+        "image": "https://yt3.googleusercontent.com/VkF7NoDHsDrdfdUY87a7bEdT2XHT6s0Qd8yjh8LTa1KwzSnUd9aGJe2Od2dgn3HIMUkXgZUYB1k=s900-c-k-c0x00ffffff-no-rj",
+        "profileDescription": "Conduit Open Bazaar is an open conversation about building the future of commerce.",
+        "profileImage": "/profile-photos/conduit-open-bazaar-youtube.jpg",
+        "sourceLabel": "youtube.com",
+        "subscribersCount": 12,
+        "subscribersCountRaw": "12 subscribers",
+        "title": "Conduit Open Bazaar on YouTube"
+      },
+      "type": "rich",
+      "url": "https://www.youtube.com/@ConduitMarket"
+    },
+    {
+      "enabled": true,
+      "group": "follow-me",
       "icon": "x",
       "id": "the-bitcoin-nova-x",
       "label": "The Bitcoin Nova X",
@@ -337,33 +308,73 @@
         }
       },
       "enabled": true,
-      "group": "watch-listen",
+      "group": "follow-me",
       "icon": "x",
       "id": "x",
       "label": "X",
       "type": "rich",
-      "url": "https://x.com/StacingSats"
+      "url": "https://x.com/StacingSats",
+      "metadata": {
+        "image": "https://pbs.twimg.com/profile_images/2119931042563788800/bSSHPppI_400x400.jpg",
+        "profileImage": "/profile-photos/stacing-sats-x.jpg",
+        "descriptionSource": "manual"
+      }
+    },
+    {
+      "enabled": true,
+      "enrichment": {
+        "enabled": false
+      },
+      "group": "follow-me",
+      "icon": "primal",
+      "id": "nostr",
+      "label": "Nostr",
+      "metadata": {
+        "description": "NIP-05 staci@conduit.market",
+        "descriptionSource": "manual",
+        "handle": "staci",
+        "image": "https://blossom.primal.net/82829357099b876df0f6de4eb24143c35d0b6903f639ad08377ce35af5fa4e93.gif",
+        "profileDescription": "NIP-05 staci@conduit.market",
+        "profileImage": "/profile-photos/staci-nostr.jpg",
+        "sourceLabel": "primal.net",
+        "title": "Staci"
+      },
+      "type": "rich",
+      "url": "https://primal.net/p/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr"
+    },
+    {
+      "enabled": true,
+      "group": "follow-me",
+      "id": "bitcoin-nova-website",
+      "label": "Website",
+      "type": "simple",
+      "url": "https://bitcoinnova.store/",
+      "custom": {
+        "quickLinks": {
+          "iconOnly": true
+        }
+      }
     }
   ],
   "order": [
-    "the-bitcoin-nova",
-    "home-bitcoin-black-sheep",
-    "the-bitcoin-adviser-the-bitcoin-nova",
-    "home-microseed",
+    "youtube",
+    "fountain",
+    "conduit-open-bazaar-youtube",
+    "live-with-the-hive-podcast",
+    "the-bitcoin-nova-x",
+    "x",
+    "nostr",
+    "conduit",
+    "bookings-thebitcoinnova-gmail-com",
     "satoshoes",
+    "home-microseed",
     "the-bitcoin-way",
     "altair-tech",
     "bitcoin-sovryn",
-    "youtube",
-    "the-bitcoin-nova-x",
-    "x",
-    "live-with-the-hive-podcast",
-    "fountain",
-    "rumble",
-    "audible-the-bitcoin-nova-podcast",
-    "the-bitcoin-nova-podcast-on-amazon-music",
+    "the-bitcoin-adviser-the-bitcoin-nova",
+    "home-bitcoin-black-sheep",
     "club-orange",
-    "tip-staci",
-    "bookings-thebitcoinnova-gmail-com"
+    "rumble",
+    "bitcoin-nova-website"
   ]
 }

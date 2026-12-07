@@ -5,16 +5,16 @@
       "linkId": "altair-tech",
       "sourceUrl": "https://altairtech.io/",
       "capturedAt": "2026-04-07T10:37:09.694Z",
-      "updatedAt": "2026-10-13T14:42:45.747Z",
+      "updatedAt": "2026-12-07T04:31:32.991Z",
       "metadata": {
-        "title": "#1 Trusted Source for Bitcoin Miners, Parts & Accessories",
-        "description": "We are an American Bitcoin mining company that's building a one-stop-shop for all popular bitcoin miners, parts & accessories.",
+        "title": "Buy Bitcoin Miners: Home & Commercial | Altair Technology",
+        "description": "Shop home and commercial Bitcoin miners, parts and accessories from a US seller. Authorized Canaan distributor, shipping worldwide from St. Louis, Missouri.",
         "image": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "ogImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "twitterImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "sourceLabel": "altairtech.io"
       },
-      "lastModified": "Sun, 11 Oct 2026 01:53:22 GMT"
+      "lastModified": "Mon, 07 Dec 2026 02:24:01 GMT"
     },
     "bitcoin-sovryn": {
       "linkId": "bitcoin-sovryn",
@@ -27,35 +27,67 @@
         "image": "https://bitcoinsovryn.com/cdn/shop/files/Logo_BitcoinSovryn_HeadBanner.png?v=1785658247&width=500",
         "sourceLabel": "bitcoinsovryn.com"
       },
-      "etag": "\"page_cache:93620306263:IndexController:1edc94f461042e0203a09b43320806a0:58bddff1781235821efb28668f2ca56d\""
+      "etag": "\"sfr:computation:v2:500a84672bec1501cd8e86fff48f272f080d9e69b65f1a5a7b17ba97ccf59e62:8c6c41db9deaca491c024b401c82c77a\""
     },
     "club-orange": {
       "linkId": "club-orange",
       "sourceUrl": "https://www.cluborange.org/signup?referral=bitcoinnova",
       "capturedAt": "2026-04-01T09:40:23.555Z",
-      "updatedAt": "2026-04-01T09:40:23.555Z",
+      "updatedAt": "2026-12-07T04:31:32.991Z",
       "metadata": {
-        "title": "Join Club Orange — Connect with 19K+ Bitcoiners",
-        "description": "Join 19,000+ Bitcoiners in 71 countries. Get a Club Orange membership starting at $40/year or pay in sats. Find local meetups, events, merchants, and your Bitcoin community. Formerly Orange Pill App.",
-        "image": "https://cdn.prod.website-files.com/6369265d66eb946d6a92ce82/65b33128be4fad42734db544_Bitcoin_Social_Layer.webp",
-        "ogImage": "https://cdn.prod.website-files.com/6369265d66eb946d6a92ce82/65b33128be4fad42734db544_Bitcoin_Social_Layer.webp",
-        "twitterImage": "https://cdn.prod.website-files.com/6369265d66eb946d6a92ce82/65b33128be4fad42734db544_Bitcoin_Social_Layer.webp",
+        "title": "Join Club Orange \u2014 Connect with 20K+ Bitcoiners",
+        "description": "Join 20K+ Bitcoiners in 71 countries. Membership starts at $29.99/year, or pay in sats for 21% off. Find local meetups, events, merchants and friends.",
+        "image": "https://cluborange.org/images/og/bitcoin-social-layer.jpg",
+        "ogImage": "https://cluborange.org/images/og/bitcoin-social-layer.jpg",
+        "twitterImage": "https://cluborange.org/images/og/bitcoin-social-layer.jpg",
         "sourceLabel": "signup.cluborange.org",
-        "profileImage": "https://cdn.prod.website-files.com/6369265d66eb946d6a92ce82/65b33128be4fad42734db544_Bitcoin_Social_Layer.webp"
+        "profileImage": "https://cluborange.org/images/og/bitcoin-social-layer.jpg"
       },
+      "etag": "\"15y9lee2gug1ddf\"",
       "lastModified": "Tue, 06 Oct 2026 13:49:38 GMT"
+    },
+    "conduit": {
+      "linkId": "conduit",
+      "sourceUrl": "https://conduit.market/",
+      "capturedAt": "2026-12-07T04:34:35.067Z",
+      "updatedAt": "2026-12-07T04:34:35.067Z",
+      "metadata": {
+        "title": "Conduit \u2014 Mind your own business",
+        "description": "A peer-to-peer marketplace for independent trade. Own your store, get paid directly, and keep order conversations private with encrypted messages. Shop or sell with Conduit.",
+        "image": "https://conduit.market/og-parcel.jpg",
+        "ogImage": "https://conduit.market/og-parcel.jpg",
+        "twitterImage": "https://conduit.market/og-parcel.jpg",
+        "sourceLabel": "conduit.market"
+      }
+    },
+    "conduit-open-bazaar-youtube": {
+      "linkId": "conduit-open-bazaar-youtube",
+      "sourceUrl": "https://www.youtube.com/@ConduitMarket/about",
+      "capturedAt": "2026-12-07T04:31:32.991Z",
+      "updatedAt": "2026-12-07T04:31:32.991Z",
+      "metadata": {
+        "title": "Conduit Market",
+        "description": "Conduit Open Bazaar is an open conversation about building the future of commerce.Join Eric and Staci as they explore what we're building at Conduit, share b...",
+        "image": "https://yt3.googleusercontent.com/VkF7NoDHsDrdfdUY87a7bEdT2XHT6s0Qd8yjh8LTa1KwzSnUd9aGJe2Od2dgn3HIMUkXgZUYB1k=s900-c-k-c0x00ffffff-no-rj",
+        "ogImage": "https://yt3.googleusercontent.com/VkF7NoDHsDrdfdUY87a7bEdT2XHT6s0Qd8yjh8LTa1KwzSnUd9aGJe2Od2dgn3HIMUkXgZUYB1k=s900-c-k-c0x00ffffff-no-rj",
+        "twitterImage": "https://yt3.googleusercontent.com/VkF7NoDHsDrdfdUY87a7bEdT2XHT6s0Qd8yjh8LTa1KwzSnUd9aGJe2Od2dgn3HIMUkXgZUYB1k=s900-c-k-c0x00ffffff-no-rj",
+        "sourceLabel": "youtube.com",
+        "profileImage": "https://yt3.googleusercontent.com/VkF7NoDHsDrdfdUY87a7bEdT2XHT6s0Qd8yjh8LTa1KwzSnUd9aGJe2Od2dgn3HIMUkXgZUYB1k=s900-c-k-c0x00ffffff-no-rj",
+        "subscribersCount": 12,
+        "subscribersCountRaw": "12 subscribers"
+      }
     },
     "fountain": {
       "linkId": "fountain",
       "sourceUrl": "https://fountain.fm/show/ACfqgNSBFCxAxuB5jXgu",
       "capturedAt": "2026-04-07T10:37:09.694Z",
-      "updatedAt": "2026-09-02T11:53:33.804Z",
+      "updatedAt": "2026-12-07T04:31:32.991Z",
       "metadata": {
-        "title": "The Bitcoin Nova Podcast • Listen on Fountain",
-        "description": "Welcome to The Bitcoin Nova ⚡️\nBitcoin is more than money. It’s a movement built by people choosing ownership, freedom, and a different way forward.\nI’m Staci, The Bitcoin Nova: podcaster, community builder, Bitcoiner, and Head of Community at Conduit.\nI share conversations with the builders, creators, entrepreneurs, educators, and everyday Bitcoiners who are actually moving this space forward. We talk Bitcoin, self-sovereignty, open protocols, culture, and what it looks like to actually use Bitcoin in the real world.\n🎙️ Interviews & conversations   \n⚡ Bitcoin, Nostr & open commerce   \n🧡 Community, creators & builders   \n🚀 Stories from the people pushing Bitcoin forward",
-        "image": "https://feeds.fountain.fm/AQ51qsrZAhJEKtSMUc96/files/COVER_ART---DEFAULT---d7a9605c-08db-40e9-9836-d8e38b148543.jpg",
-        "ogImage": "https://feeds.fountain.fm/AQ51qsrZAhJEKtSMUc96/files/COVER_ART---DEFAULT---d7a9605c-08db-40e9-9836-d8e38b148543.jpg",
-        "twitterImage": "https://feeds.fountain.fm/AQ51qsrZAhJEKtSMUc96/files/COVER_ART---DEFAULT---d7a9605c-08db-40e9-9836-d8e38b148543.jpg",
+        "title": "The Bitcoin Nova Podcast \u2022 Listen on Fountain",
+        "description": "Welcome to The Bitcoin Nova \u26a1\ufe0f\nBitcoin is more than money. It\u2019s a movement built by people choosing ownership, freedom, and a different way forward.\nI\u2019m Staci, The Bitcoin Nova: podcaster, community builder, Bitcoiner, and Head of Community at Conduit.\nI share conversations with the builders, creators, entrepreneurs, educators, and everyday Bitcoiners who are actually moving this space forward. We talk Bitcoin, self-sovereignty, open protocols, culture, and what it looks like to actually use Bitcoin in the real world.\n\ud83c\udf99\ufe0f Interviews & conversations   \n\u26a1 Bitcoin, Nostr & open commerce   \n\ud83e\udde1 Community, creators & builders   \n\ud83d\ude80 Stories from the people pushing Bitcoin forward",
+        "image": "https://feeds.fountain.fm/AQ51qsrZAhJEKtSMUc96/files/COVER_ART---DEFAULT---f1676af9-1621-4a97-ba02-cd80440ea659.jpg",
+        "ogImage": "https://feeds.fountain.fm/AQ51qsrZAhJEKtSMUc96/files/COVER_ART---DEFAULT---f1676af9-1621-4a97-ba02-cd80440ea659.jpg",
+        "twitterImage": "https://feeds.fountain.fm/AQ51qsrZAhJEKtSMUc96/files/COVER_ART---DEFAULT---f1676af9-1621-4a97-ba02-cd80440ea659.jpg",
         "sourceLabel": "fountain.fm"
       }
     },
@@ -66,7 +98,7 @@
       "updatedAt": "2026-04-01T09:40:23.555Z",
       "metadata": {
         "title": "Home - Bitcoin Black Sheep",
-        "description": "Bitcoin Black Sheep This isn’t fashion for the masses. It’s a uniform for those who refuse to be led. Bitcoin Black Sheep was born for the ones who never fit the mold. The ones who question everything. The ones who refuse to shrink just to make other people comfortable. This isn’t a brand for everyone....",
+        "description": "Bitcoin Black Sheep This isn\u2019t fashion for the masses. It\u2019s a uniform for those who refuse to be led. Bitcoin Black Sheep was born for the ones who never fit the mold. The ones who question everything. The ones who refuse to shrink just to make other people comfortable. This isn\u2019t a brand for everyone....",
         "image": "https://bitcoinblacksheep.com/wp-content/uploads/2025/11/cropped-AC96E2A4-4B9B-4F6C-BF19-36A11B3782D3.png",
         "sourceLabel": "bitcoinblacksheep.com"
       }
@@ -84,23 +116,23 @@
         "twitterImage": "https://microseed.io/wp-content/uploads/2025/08/IMG_1276-2-rotated.jpg",
         "sourceLabel": "microseed.io"
       },
-      "lastModified": "Fri, 08 May 2026 22:34:55 GMT"
+      "lastModified": "Mon, 07 Dec 2026 04:54:07 GMT"
     },
     "live-with-the-hive-podcast": {
       "linkId": "live-with-the-hive-podcast",
-      "sourceUrl": "https://www.youtube.com/@HiveMinded21/about",
-      "capturedAt": "2026-04-01T09:40:23.555Z",
-      "updatedAt": "2026-10-13T14:42:45.747Z",
+      "sourceUrl": "https://www.youtube.com/@hiveminded21/about",
+      "capturedAt": "2026-12-07T04:52:46.606Z",
+      "updatedAt": "2026-12-07T04:52:46.606Z",
       "metadata": {
         "title": "Hive Minded",
         "description": "The Hive Minded is created and hosted by Staci Costopoulos, creator of The Bitcoin Nova.The Hive Minded is a Bitcoin hangout. Real conversations, reactions, ...",
-        "image": "https://yt3.googleusercontent.com/jgT_Z5_VUstZ801ghPeNNzQ0MBgznSfiIMJIKLDvp6H-lbBFZ9IMw6awzWxNG3tS8_hJ4fhLGA=s900-c-k-c0x00ffffff-no-rj",
-        "ogImage": "https://yt3.googleusercontent.com/jgT_Z5_VUstZ801ghPeNNzQ0MBgznSfiIMJIKLDvp6H-lbBFZ9IMw6awzWxNG3tS8_hJ4fhLGA=s900-c-k-c0x00ffffff-no-rj",
-        "twitterImage": "https://yt3.googleusercontent.com/jgT_Z5_VUstZ801ghPeNNzQ0MBgznSfiIMJIKLDvp6H-lbBFZ9IMw6awzWxNG3tS8_hJ4fhLGA=s900-c-k-c0x00ffffff-no-rj",
+        "image": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
+        "ogImage": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
+        "twitterImage": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
         "sourceLabel": "youtube.com",
-        "profileImage": "https://yt3.googleusercontent.com/jgT_Z5_VUstZ801ghPeNNzQ0MBgznSfiIMJIKLDvp6H-lbBFZ9IMw6awzWxNG3tS8_hJ4fhLGA=s900-c-k-c0x00ffffff-no-rj",
-        "subscribersCount": 659,
-        "subscribersCountRaw": "659 subscribers"
+        "profileImage": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
+        "subscribersCount": 653,
+        "subscribersCountRaw": "653 subscribers"
       }
     },
     "rumble": {
@@ -125,12 +157,13 @@
       "linkId": "satoshoes",
       "sourceUrl": "https://satoshoes.co.uk/?ref=xstac1",
       "capturedAt": "2026-04-01T09:40:23.555Z",
-      "updatedAt": "2026-04-01T09:40:23.555Z",
+      "updatedAt": "2026-12-07T04:31:32.991Z",
       "metadata": {
-        "title": "Satoshoes | Bitcoin-Themed Sneakers & Apparel — Wear The Message",
-        "description": "Bitcoin-inspired sneakers, hoodies and accessories for hodlers and freedom seekers. Unique designs you won't find on the high street. Ships worldwide with full tracking",
-        "image": "http://satoshoes.co.uk/cdn/shop/files/New_Satoshoes_Logo.png?height=628&pad_color=ffffff&v=1764584362&width=1200",
-        "ogImage": "http://satoshoes.co.uk/cdn/shop/files/New_Satoshoes_Logo.png?height=628&pad_color=ffffff&v=1764584362&width=1200",
+        "title": "Satoshoes",
+        "description": "Satoshoes is a UK-based, Bitcoin-only sneaker and streetwear brand. Satoshi Talk is our blog on Bitcoin, Lightning, Nostr and the circular economy.",
+        "image": "https://satoshoes.co.uk/assets/og-default.jpg?v=2",
+        "ogImage": "https://satoshoes.co.uk/assets/og-default.jpg?v=2",
+        "twitterImage": "https://satoshoes.co.uk/assets/og-default.jpg?v=2",
         "sourceLabel": "satoshoes.co.uk"
       },
       "etag": "\"page_cache:94205477246:IndexController:5b8e17a1315718fd8fde1e80e679d224:28fd0c66904dc7581fc46066fa76af19\""
@@ -139,13 +172,13 @@
       "linkId": "the-bitcoin-adviser-the-bitcoin-nova",
       "sourceUrl": "https://content.thebitcoinadviser.com/the-bitcoin-nova",
       "capturedAt": "2026-04-01T09:40:23.555Z",
-      "updatedAt": "2026-04-01T09:40:23.555Z",
+      "updatedAt": "2026-12-07T04:31:32.991Z",
       "metadata": {
-        "title": "The Bitcoin Adviser - The Bitcoin Nova",
-        "description": "Secure your Bitcoin with expert guidance at The Bitcoin Adviser. We help you transition off exchanges, focusing on your unique goals and providing peace of mind for your investments.",
-        "image": "https://content.thebitcoinadviser.com/hubfs/block3.png",
-        "ogImage": "https://content.thebitcoinadviser.com/hubfs/block3.png",
-        "twitterImage": "https://content.thebitcoinadviser.com/hubfs/block3.png",
+        "title": "An introduction from Staci Costopoulos | The Bitcoin Adviser",
+        "description": "Collaborative Bitcoin security with The Bitcoin Adviser, introduced by Staci Costopoulos.",
+        "image": "https://thebitcoinadviser.com/the-bitcoin-nova/kit/card",
+        "ogImage": "https://thebitcoinadviser.com/the-bitcoin-nova/kit/card",
+        "twitterImage": "https://thebitcoinadviser.com/the-bitcoin-nova/kit/card",
         "sourceLabel": "content.thebitcoinadviser.com"
       },
       "lastModified": "Sun, 13 Sep 2026 10:37:44 GMT"
@@ -163,7 +196,7 @@
         "twitterImage": "https://imgproxy.fourthwall.dev/NAyaO0KRbLeRPi9fCxfKafCsg9joK0bCPE9Mz0Jdm-A/w:1200/sm:1/enc/FNEq3fHnhor1KeC-/uNNaBGJ5cCaEPfgy/4aVqCKBdDo49WVWy/OK9b3ZlOTvaqhOxy/LBUiJuwWy4p9duQT/_q7k1xYKVn2qv7TA/8KZ9BS58ETH3yKSD/M80b5OUDjWGzwSKC/ZXUNGRnLhvSolD8Y/ztjXJ93Y0yFy3xTz/4hwl85Quf2Ii7-47/t7fGJG6IRJ43JtIu/28C-YgJr6fM7-yMN/Vrzr8A5Y0Y5QfFlA/pKltqUli_-7yc_eq/f_8vLp-uumS2fmKc.png",
         "sourceLabel": "bitcoinnova.store"
       },
-      "etag": "W/\"e2b12f16ff726fef34af6f70bca782a2\""
+      "etag": "W/\"3281fef1c1d94f85b39201ec3a58a0ae\""
     },
     "the-bitcoin-nova-x": {
       "linkId": "the-bitcoin-nova-x",
@@ -182,7 +215,7 @@
         "followingCount": 664,
         "followingCountRaw": "664 Following"
       },
-      "lastModified": "Tue, 13 Oct 2026 14:43:21 GMT"
+      "lastModified": "Mon, 07 Dec 2026 04:31:54 GMT"
     },
     "the-bitcoin-way": {
       "linkId": "the-bitcoin-way",
@@ -190,14 +223,14 @@
       "capturedAt": "2026-04-07T10:37:09.694Z",
       "updatedAt": "2026-04-07T10:37:09.694Z",
       "metadata": {
-        "title": "Bitcoin Nova – Bitcoin YouTube Channel",
+        "title": "Bitcoin Nova \u2013 Bitcoin YouTube Channel",
         "description": "See what Bitcoin Nova has to say about us. Real feedback from someone securing their Bitcoin the right way.",
         "image": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "ogImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com"
       },
-      "lastModified": "Sat, 10 Oct 2026 13:11:10 GMT"
+      "lastModified": "Sun, 06 Dec 2026 22:23:34 GMT"
     },
     "x": {
       "linkId": "x",
@@ -207,7 +240,7 @@
       "metadata": {
         "title": "@StacingSats on X",
         "description": "Posts and updates from @StacingSats on X.",
-        "profileDescription": "🎙️ Host of @TheBitcoinNova | The Bitcoin Army Community Leader | Head of Community @Conduit_market 💜 Connecting energy, creating a brighter world ✨",
+        "profileDescription": "\ud83c\udf99\ufe0f Host of @TheBitcoinNova | The Bitcoin Army Community Leader | Head of Community @Conduit_market \ud83d\udc9c Connecting energy, creating a brighter world \u2728",
         "image": "https://unavatar.io/x/StacingSats",
         "sourceLabel": "x.com",
         "profileImage": "https://unavatar.io/x/StacingSats",
@@ -216,7 +249,7 @@
         "followingCount": 4592,
         "followingCountRaw": "4,592 Following"
       },
-      "lastModified": "Tue, 13 Oct 2026 14:43:22 GMT"
+      "lastModified": "Mon, 07 Dec 2026 04:31:55 GMT"
     },
     "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno": {
       "linkId": "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno",
@@ -234,19 +267,34 @@
     },
     "youtube": {
       "linkId": "youtube",
-      "sourceUrl": "https://www.youtube.com/@StaciNova/about",
-      "capturedAt": "2026-04-01T09:40:23.555Z",
-      "updatedAt": "2026-10-13T14:42:45.747Z",
+      "sourceUrl": "https://www.youtube.com/@TheBitcoinNova/about",
+      "capturedAt": "2026-12-07T04:31:32.991Z",
+      "updatedAt": "2026-12-07T04:31:32.991Z",
       "metadata": {
         "title": "The Bitcoin Nova Podcast",
-        "description": "⚡️ Welcome to The Bitcoin Nova ⚡️Bitcoin is more than money. It’s a movement built by people choosing ownership, freedom, and a different way forward.I’m Sta...",
-        "image": "https://yt3.googleusercontent.com/D_4xv3vaZH0G1LHHy13hLLKQ_Meg80my8QTy-NlF_9G4gYt9XJTvYFAFxggVzVUnrP16RFwFug=s900-c-k-c0x00ffffff-no-rj",
-        "ogImage": "https://yt3.googleusercontent.com/D_4xv3vaZH0G1LHHy13hLLKQ_Meg80my8QTy-NlF_9G4gYt9XJTvYFAFxggVzVUnrP16RFwFug=s900-c-k-c0x00ffffff-no-rj",
-        "twitterImage": "https://yt3.googleusercontent.com/D_4xv3vaZH0G1LHHy13hLLKQ_Meg80my8QTy-NlF_9G4gYt9XJTvYFAFxggVzVUnrP16RFwFug=s900-c-k-c0x00ffffff-no-rj",
+        "description": "Welcome to The Bitcoin Nova! I\u2019m Staci. If you\u2019re curious about a future where you have more ownership over your money, your identity, and your business, joi...",
+        "image": "https://yt3.googleusercontent.com/wUS08ygJGYbPY7OsNBJ3wVm5KwQICFxsMMYuHO_HsDgHx_2pIaWC49dUoKCn6jjZzHggtcaz5Q=s900-c-k-c0x00ffffff-no-rj",
+        "ogImage": "https://yt3.googleusercontent.com/wUS08ygJGYbPY7OsNBJ3wVm5KwQICFxsMMYuHO_HsDgHx_2pIaWC49dUoKCn6jjZzHggtcaz5Q=s900-c-k-c0x00ffffff-no-rj",
+        "twitterImage": "https://yt3.googleusercontent.com/wUS08ygJGYbPY7OsNBJ3wVm5KwQICFxsMMYuHO_HsDgHx_2pIaWC49dUoKCn6jjZzHggtcaz5Q=s900-c-k-c0x00ffffff-no-rj",
         "sourceLabel": "youtube.com",
-        "profileImage": "https://yt3.googleusercontent.com/D_4xv3vaZH0G1LHHy13hLLKQ_Meg80my8QTy-NlF_9G4gYt9XJTvYFAFxggVzVUnrP16RFwFug=s900-c-k-c0x00ffffff-no-rj",
-        "subscribersCount": 34500,
-        "subscribersCountRaw": "34.5K subscribers"
+        "profileImage": "https://yt3.googleusercontent.com/wUS08ygJGYbPY7OsNBJ3wVm5KwQICFxsMMYuHO_HsDgHx_2pIaWC49dUoKCn6jjZzHggtcaz5Q=s900-c-k-c0x00ffffff-no-rj",
+        "subscribersCount": 40600,
+        "subscribersCountRaw": "40.6K subscribers"
+      }
+    },
+    "nostr": {
+      "linkId": "nostr",
+      "sourceUrl": "https://primal.net/p/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr",
+      "capturedAt": "2026-12-07T05:16:00.000Z",
+      "updatedAt": "2026-12-07T05:16:00.000Z",
+      "metadata": {
+        "title": "Staci",
+        "description": "NIP-05 staci@conduit.market",
+        "image": "https://blossom.primal.net/82829357099b876df0f6de4eb24143c35d0b6903f639ad08377ce35af5fa4e93.gif",
+        "profileImage": "/profile-photos/staci-nostr.jpg",
+        "handle": "staci",
+        "sourceLabel": "primal.net",
+        "profileDescription": "NIP-05 staci@conduit.market"
       }
     }
   }

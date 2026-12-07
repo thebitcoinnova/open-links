@@ -104,6 +104,7 @@ Ensure the new theme stylesheet is imported where other theme files are loaded.
 
 Current theme files include:
 
+- `bitcoin-nova.css`
 - `daybreak.css`
 - `editorial.css`
 - `futuristic.css`

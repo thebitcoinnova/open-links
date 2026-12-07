@@ -1,0 +1,226 @@
+/* Outfit by Rodrigo Fuenzalida, SIL Open Font License 1.1.
+   Source: https://fonts.google.com/specimen/Outfit
+   Files: src/assets/fonts/outfit-latin-*.woff2
+   License: src/assets/fonts/Outfit-OFL.txt */
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../assets/fonts/outfit-latin-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../../assets/fonts/outfit-latin-700.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../../assets/fonts/outfit-latin-800.woff2") format("woff2");
+}
+
+:root[data-theme="bitcoin-nova"][data-mode="dark"] {
+  --font-display: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --surface-bg: #f7a56f;
+  --surface-panel: #3a1024;
+  --surface-card: #3a1024;
+  --surface-pill: #4a1830;
+  --text-primary: #fff7ef;
+  --text-muted: #f0d5e2;
+  --accent: #ff8a5b;
+  --accent-strong: #ffe7a3;
+  --border-subtle: rgb(255 214 160 / 0.42);
+  --border-strong: rgb(255 231 163 / 0.82);
+}
+
+:root[data-theme="bitcoin-nova"][data-mode="light"] {
+  --font-display: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --surface-bg: #f7c4b0;
+  --surface-panel: #fff6f1;
+  --surface-card: #fff6f1;
+  --surface-pill: #ffe4d6;
+  --text-primary: #3a1024;
+  --text-muted: #6a3048;
+  --accent: #c43778;
+  --accent-strong: #8d1d4e;
+  --border-subtle: rgb(58 16 36 / 0.22);
+  --border-strong: rgb(196 55 120 / 0.55);
+}
+
+:root[data-theme="bitcoin-nova"] {
+  --radius-sm: 0.55rem;
+  --radius-md: 0.9rem;
+  --radius-lg: 1.2rem;
+  --shadow-focus: 0 0 0 3px color-mix(in srgb, var(--accent-strong) 80%, transparent);
+}
+
+:root[data-theme="bitcoin-nova"] {
+  background-color: #f7a56f;
+}
+
+:root[data-theme="bitcoin-nova"] body {
+  background-color: transparent;
+  background-image: none;
+}
+
+:root[data-theme="bitcoin-nova"] body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: #f7a56f;
+  background-image: linear-gradient(
+    180deg,
+    #f8c4e4 0%,
+    #f59bc8 22%,
+    #f79290 46%,
+    #f7a56f 72%,
+    #ffe4a3 100%
+  );
+}
+
+:root[data-theme="bitcoin-nova"] .top-utility-bar,
+:root[data-theme="bitcoin-nova"] .site-footer,
+:root[data-theme="bitcoin-nova"] body .top-utility-bar[data-sticky-mobile="true"] {
+  border: 1px solid rgb(255 214 160 / 0.72);
+  border-radius: 1.2rem;
+  background: #fff8f2;
+  color: #3a1024;
+  backdrop-filter: none;
+}
+
+:root[data-theme="bitcoin-nova"] .top-utility-bar {
+  padding: 0.4rem 0.75rem;
+}
+
+:root[data-theme="bitcoin-nova"] .utility-title,
+:root[data-theme="bitcoin-nova"] .site-footer,
+:root[data-theme="bitcoin-nova"] .site-footer-description {
+  color: #3a1024;
+}
+
+:root[data-theme="bitcoin-nova"] .utility-logo,
+:root[data-theme="bitcoin-nova"] .site-footer-logo {
+  object-fit: contain;
+  object-position: center;
+  border-radius: 0;
+  filter: none;
+}
+
+:root[data-theme="bitcoin-nova"] .utility-logo {
+  --utility-logo-size: clamp(2.7rem, 9vw, 3.4rem);
+  width: var(--utility-logo-size);
+  height: var(--utility-logo-size);
+}
+
+:root[data-theme="bitcoin-nova"] .page {
+  position: relative;
+  z-index: 1;
+}
+
+:root[data-theme="bitcoin-nova"] .site-footer {
+  padding: calc(var(--space-4) * var(--density-scale));
+}
+
+:root[data-theme="bitcoin-nova"][data-mode="dark"] .profile-header {
+  padding: calc(var(--space-5) * var(--density-scale));
+  border: 1px solid rgb(255 231 163 / 0.45);
+  border-radius: 1.4rem;
+  background: #3a1024;
+  box-shadow: 0 16px 36px rgb(58 16 36 / 0.18);
+}
+
+:root[data-theme="bitcoin-nova"][data-mode="light"] .profile-header {
+  padding: calc(var(--space-5) * var(--density-scale));
+  border: 1px solid rgb(58 16 36 / 0.12);
+  border-radius: 1.4rem;
+  background: #fff8f2;
+  box-shadow: 0 16px 36px rgb(58 16 36 / 0.12);
+}
+
+:root[data-theme="bitcoin-nova"] .profile-avatar {
+  --profile-avatar-base: 108px;
+  box-sizing: border-box;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+@media (max-width: 760px) {
+  :root[data-theme="bitcoin-nova"] .profile-avatar {
+    --profile-avatar-base: 92px;
+  }
+}
+
+:root[data-theme="bitcoin-nova"] .profile-copy h1 {
+  color: var(--accent-strong);
+  font-weight: 800;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+:root[data-theme="bitcoin-nova"]
+  .profile-header[data-alignment-default="center"]
+  .profile-action-bar {
+  width: min(100%, 34rem);
+}
+
+:root[data-theme="bitcoin-nova"] .profile-headline {
+  max-width: 36rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+:root[data-theme="bitcoin-nova"] .section-heading {
+  display: inline-block;
+  margin-bottom: calc(var(--space-3) * var(--density-scale));
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #3a1024;
+}
+
+:root[data-theme="bitcoin-nova"][data-mode="dark"] .non-payment-card-frame {
+  border-color: rgb(255 231 163 / 0.38);
+  background: #3a1024;
+  box-shadow: 0 14px 32px rgb(58 16 36 / 0.16);
+}
+
+:root[data-theme="bitcoin-nova"][data-mode="light"] .non-payment-card-frame {
+  border-color: rgb(58 16 36 / 0.12);
+  background: #fff8f2;
+  box-shadow: 0 12px 28px rgb(58 16 36 / 0.1);
+}
+
+:root[data-theme="bitcoin-nova"] .non-payment-card-frame:hover {
+  border-color: var(--border-strong);
+}
+
+:root[data-theme="bitcoin-nova"] .utility-pill,
+:root[data-theme="bitcoin-nova"] .theme-toggle,
+:root[data-theme="bitcoin-nova"] .utility-menu-link,
+:root[data-theme="bitcoin-nova"] .utility-menu-action {
+  border-color: var(--border-subtle);
+}
+
+:root[data-theme="bitcoin-nova"] .theme-toggle:focus-visible,
+:root[data-theme="bitcoin-nova"] .utility-menu-link:focus-visible,
+:root[data-theme="bitcoin-nova"] .utility-menu-action:focus-visible,
+:root[data-theme="bitcoin-nova"] .non-payment-card-frame:focus-within {
+  border-color: var(--accent-strong);
+  box-shadow: var(--shadow-focus);
+}

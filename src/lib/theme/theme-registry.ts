@@ -16,6 +16,7 @@ const ALL_THEMES: ThemeDefinition[] = [
   { id: "editorial", label: "Editorial", intensity: "strong" },
   { id: "futuristic", label: "Futuristic", intensity: "strong" },
   { id: "humanist", label: "Humanist", intensity: "strong" },
+  { id: "bitcoin-nova", label: "Bitcoin Nova", intensity: "strong" },
 ];
 
 const REGISTRY = new Map(ALL_THEMES.map((theme) => [theme.id, theme]));

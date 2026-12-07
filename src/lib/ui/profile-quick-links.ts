@@ -4,12 +4,14 @@ import {
   resolveSupportedSocialProfile,
 } from "../content/social-profile-fields";
 
+export type ProfileQuickLinkPlatform = SupportedSocialProfilePlatform | "website";
+
 export interface ResolvedProfileQuickLink {
   id: string;
   label: string;
   url: string;
   icon?: string;
-  platform: SupportedSocialProfilePlatform;
+  platform: ProfileQuickLinkPlatform;
   contentOrder: number;
 }
 
@@ -57,8 +59,15 @@ const compareQuickLinks = (
   left: ResolvedProfileQuickLink,
   right: ResolvedProfileQuickLink,
 ): number => {
-  const leftPriority = priorityLookup.get(left.platform);
-  const rightPriority = priorityLookup.get(right.platform);
+  const leftWebsite = left.platform === "website" ? 0 : 1;
+  const rightWebsite = right.platform === "website" ? 0 : 1;
+  if (leftWebsite !== rightWebsite) {
+    return leftWebsite - rightWebsite;
+  }
+
+  const leftPriority = left.platform === "website" ? undefined : priorityLookup.get(left.platform);
+  const rightPriority =
+    right.platform === "website" ? undefined : priorityLookup.get(right.platform);
   const leftRank = leftPriority ?? Number.MAX_SAFE_INTEGER;
   const rightRank = rightPriority ?? Number.MAX_SAFE_INTEGER;
 
@@ -71,6 +80,12 @@ const compareQuickLinks = (
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
+
+export const isIconOnlyQuickLink = (link: OpenLink): boolean =>
+  link.custom?.quickLinks?.iconOnly === true;
+
+export const linksForCardSections = (links: OpenLink[]): OpenLink[] =>
+  links.filter((link) => link.enabled !== false && !isIconOnlyQuickLink(link));
 
 const resolveCanonicalQuickLink = (link: OpenLink): boolean => {
   const maybe_custom = link.custom;
@@ -111,7 +126,19 @@ const resolveQuickLinkCandidate = (link: OpenLink, index: number): QuickLinkCand
   });
 
   if (!maybe_supported_profile) {
-    return null;
+    if (!isIconOnlyQuickLink(link) || !link.url?.startsWith("http")) {
+      return null;
+    }
+
+    return {
+      id: link.id,
+      label: link.label,
+      url: link.url,
+      icon: link.icon,
+      platform: "website",
+      contentOrder: resolveContentOrder(link, index),
+      isCanonical: resolveCanonicalQuickLink(link),
+    };
   }
 
   return {
@@ -131,7 +158,7 @@ export const resolveProfileQuickLinks = (links: OpenLink[]): ResolvedProfileQuic
     .filter((link): link is QuickLinkCandidate => Boolean(link))
     .sort(compareQuickLinks);
 
-  const winners = new Map<SupportedSocialProfilePlatform, QuickLinkCandidate>();
+  const winners = new Map<ProfileQuickLinkPlatform, QuickLinkCandidate>();
 
   for (const candidate of candidates) {
     const maybe_existing = winners.get(candidate.platform);
