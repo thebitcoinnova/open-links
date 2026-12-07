@@ -177,6 +177,19 @@
       "url": "https://bitcoinsovryn.com/"
     },
     {
+      "enabled": true,
+      "group": "community-partners",
+      "id": "conduit",
+      "label": "Conduit",
+      "description": "Head of Community at Conduit",
+      "metadata": {
+        "description": "Head of Community at Conduit",
+        "descriptionSource": "manual"
+      },
+      "type": "rich",
+      "url": "https://conduit.market"
+    },
+    {
       "custom": {
         "import": {
           "importedAt": "2026-03-18T11:24:40.180Z",
@@ -281,15 +294,15 @@
         },
         "rails": [
           {
-            "address": "xstac1@strike.me",
-            "id": "strike",
-            "label": "Strike",
+            "address": "staci@conduit.cash",
+            "id": "lightning",
+            "label": "Lightning",
             "rail": "lightning"
           }
         ]
       },
       "type": "payment",
-      "url": "lightning:xstac1@strike.me"
+      "url": "lightning:staci@conduit.cash"
     },
     {
       "custom": {
@@ -316,9 +329,32 @@
       "enabled": true,
       "group": "watch-listen",
       "id": "youtube",
-      "label": "Staci Nova YouTube",
+      "label": "The Bitcoin Nova YouTube",
       "type": "rich",
-      "url": "https://www.youtube.com/@StaciNova"
+      "url": "https://www.youtube.com/@TheBitcoinNova"
+    },
+    {
+      "enabled": true,
+      "enrichment": {
+        "enabled": false
+      },
+      "group": "watch-listen",
+      "id": "conduit-open-bazaar-youtube",
+      "label": "Conduit Open Bazaar on YouTube",
+      "metadata": {
+        "description": "Conduit Open Bazaar is an open conversation about building the future of commerce.",
+        "descriptionSource": "manual",
+        "handle": "conduitmarket",
+        "image": "https://yt3.googleusercontent.com/VkF7NoDHsDrdfdUY87a7bEdT2XHT6s0Qd8yjh8LTa1KwzSnUd9aGJe2Od2dgn3HIMUkXgZUYB1k=s900-c-k-c0x00ffffff-no-rj",
+        "profileDescription": "Conduit Open Bazaar is an open conversation about building the future of commerce.",
+        "profileImage": "https://yt3.googleusercontent.com/VkF7NoDHsDrdfdUY87a7bEdT2XHT6s0Qd8yjh8LTa1KwzSnUd9aGJe2Od2dgn3HIMUkXgZUYB1k=s900-c-k-c0x00ffffff-no-rj",
+        "sourceLabel": "youtube.com",
+        "subscribersCount": 12,
+        "subscribersCountRaw": "12 subscribers",
+        "title": "Conduit Open Bazaar on YouTube"
+      },
+      "type": "rich",
+      "url": "https://www.youtube.com/@ConduitMarket"
     },
     {
       "enabled": true,
@@ -355,6 +391,7 @@
     "altair-tech",
     "bitcoin-sovryn",
     "youtube",
+    "conduit-open-bazaar-youtube",
     "the-bitcoin-nova-x",
     "x",
     "live-with-the-hive-podcast",
@@ -362,6 +399,7 @@
     "rumble",
     "audible-the-bitcoin-nova-podcast",
     "the-bitcoin-nova-podcast-on-amazon-music",
+    "conduit",
     "club-orange",
     "tip-staci",
     "bookings-thebitcoinnova-gmail-com"

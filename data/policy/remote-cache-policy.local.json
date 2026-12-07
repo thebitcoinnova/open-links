@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/remote-cache-policy.schema.json",
+  "version": 1,
+  "updatedAt": "2026-12-07T04:34:00Z",
+  "rules": [
+    {
+      "id": "fork-conduit-market",
+      "pipelines": ["public_rich_metadata", "content_images"],
+      "domains": ["conduit.market"],
+      "matchSubdomains": true,
+      "checkMode": "conditional_get",
+      "summary": "Fork-only coverage for The Bitcoin Nova's Conduit site metadata and images.",
+      "docs": ["docs/data-model.md", "docs/openclaw-update-crud.md"]
+    },
+    {
+      "id": "fork-cluborange-images",
+      "pipelines": ["content_images"],
+      "domains": ["cluborange.org"],
+      "matchSubdomains": true,
+      "checkMode": "conditional_get",
+      "summary": "Fork-only image coverage for Club Orange artwork hosted on cluborange.org.",
+      "docs": ["docs/data-model.md", "docs/openclaw-update-crud.md"]
+    }
+  ]
+}

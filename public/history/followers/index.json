@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-13T14:54:16.899Z",
+  "updatedAt": "2026-12-07T04:37:22.326Z",
   "entries": [
     {
       "linkId": "live-with-the-hive-podcast",
@@ -52,15 +52,15 @@
     },
     {
       "linkId": "youtube",
-      "label": "Staci Nova YouTube",
+      "label": "The Bitcoin Nova YouTube",
       "platform": "youtube",
-      "handle": "stacinova",
-      "canonicalUrl": "https://www.youtube.com/@StaciNova",
+      "handle": "thebitcoinnova",
+      "canonicalUrl": "https://www.youtube.com/@TheBitcoinNova",
       "audienceKind": "subscribers",
       "csvPath": "history/followers/youtube.csv",
-      "latestAudienceCount": 34500,
-      "latestAudienceCountRaw": "34.5K subscribers",
-      "latestObservedAt": "2026-10-13T14:54:16.899Z"
+      "latestAudienceCount": 40600,
+      "latestAudienceCountRaw": "40.6K subscribers",
+      "latestObservedAt": "2026-12-07T04:37:22.326Z"
     }
   ]
 }

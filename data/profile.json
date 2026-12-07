@@ -1,11 +1,11 @@
 {
   "$schema": "https://open-links.dev/schema/profile.schema.json",
-  "avatar": "https://yt3.googleusercontent.com/CjT5ED3c6EP7V2-z0_YhGy7ok6kdxwy4snnFAG0Zqf7hTbIYm0SqB8nubC3PnFiLbCjH6iyTWGY=s900-c-k-c0x00ffffff-no-rj",
-  "bio": "Host of Bitcoin Nova Podcast | X Community Leader",
+  "avatar": "https://yt3.googleusercontent.com/wUS08ygJGYbPY7OsNBJ3wVm5KwQICFxsMMYuHO_HsDgHx_2pIaWC49dUoKCn6jjZzHggtcaz5Q=s900-c-k-c0x00ffffff-no-rj",
+  "bio": "Hosted by Staci Costopoulos, Head of Community at Conduit",
   "custom": {},
-  "headline": "Bitcoin educator, podcast host, and community builder",
+  "headline": "Real people. Real conviction. Real Bitcoin journeys.",
   "location": "Chicago",
-  "name": "Staci Costopoulos",
+  "name": "The Bitcoin Nova Podcast",
   "profileLinks": [
     {
       "label": "Website",
@@ -13,7 +13,7 @@
     },
     {
       "label": "YouTube",
-      "url": "https://www.youtube.com/@StaciNova"
+      "url": "https://www.youtube.com/@TheBitcoinNova"
     },
     {
       "label": "X",

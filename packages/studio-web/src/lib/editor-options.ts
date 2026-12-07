@@ -47,6 +47,7 @@ const ALL_THEME_IDS = [
   "editorial",
   "futuristic",
   "humanist",
+  "bitcoin-nova",
 ] as const;
 
 const VALID_THEME_IDS = new Set<string>(ALL_THEME_IDS);
