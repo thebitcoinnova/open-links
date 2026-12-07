@@ -11,6 +11,7 @@ import type {
 import { resolveProfilePreviewRenderKind } from "../../lib/ui/rich-card-policy";
 import BottomActionBar, { type BottomActionBarItem } from "../actions/BottomActionBar";
 import LinkSiteIcon from "../icons/LinkSiteIcon";
+import NostrClientLinks from "./NostrClientLinks";
 
 export interface CardActionButtonProps {
   ariaLabel: string;
@@ -400,6 +401,8 @@ export const NonPaymentLinkCardShell = (props: NonPaymentLinkCardShellProps) => 
           </a>
         </div>
       </Show>
+
+      <NostrClientLinks link={props.link} />
 
       <BottomActionBar class="card-action-row" items={actionItems()} label="Card actions" />
     </div>
