@@ -306,6 +306,30 @@
       "updatedAt": "2026-12-07T04:36:11.605Z",
       "contentType": "image/jpeg",
       "bytes": 47870
+    },
+    "link:nostr:image": {
+      "resolvedPath": "cache/content-images/staci-nostr.jpg",
+      "updatedAt": "2026-12-07T05:10:00.000Z",
+      "contentType": "image/jpeg",
+      "bytes": 157993
+    },
+    "link:nostr:profileImage": {
+      "resolvedPath": "cache/content-images/staci-nostr.jpg",
+      "updatedAt": "2026-12-07T05:10:00.000Z",
+      "contentType": "image/jpeg",
+      "bytes": 157993
+    },
+    "link:nostr:ogImage": {
+      "resolvedPath": "cache/content-images/staci-nostr.jpg",
+      "updatedAt": "2026-12-07T05:10:00.000Z",
+      "contentType": "image/jpeg",
+      "bytes": 157993
+    },
+    "link:nostr:twitterImage": {
+      "resolvedPath": "cache/content-images/staci-nostr.jpg",
+      "updatedAt": "2026-12-07T05:10:00.000Z",
+      "contentType": "image/jpeg",
+      "bytes": 157993
     }
   }
 }

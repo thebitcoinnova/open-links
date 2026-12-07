@@ -3,6 +3,7 @@ import test from "node:test";
 import type { OpenLink } from "../content/load-content";
 import {
   PROFILE_QUICK_LINK_PRIORITY,
+  linksForCardSections,
   resolveProfileQuickLinks,
   resolveProfileQuickLinksState,
 } from "./profile-quick-links";
@@ -307,6 +308,45 @@ test("quick-link state stays empty when no supported profile destinations qualif
   // Assert
   assert.equal(quickLinksState.hasAny, false);
   assert.deepEqual(quickLinksState.items, []);
+});
+
+test("icon-only website links join the header row and stay out of card sections", () => {
+  // Arrange
+  const links: OpenLink[] = [
+    createLink({
+      id: "show",
+      label: "Show",
+      type: "rich",
+      url: "https://www.youtube.com/@example",
+      icon: "youtube",
+    }),
+    createLink({
+      id: "website",
+      label: "Website",
+      type: "simple",
+      url: "https://bitcoinnova.store/",
+      custom: { quickLinks: { iconOnly: true } },
+    }),
+    createLink({
+      id: "rumble",
+      label: "Rumble",
+      type: "rich",
+      url: "https://rumble.com/c/c-7752998",
+      icon: "rumble",
+      custom: { quickLinks: { iconOnly: true } },
+    }),
+  ];
+
+  // Act
+  const quickLinks = resolveProfileQuickLinks(links);
+  const sectionIds = linksForCardSections(links).map((link) => link.id);
+
+  // Assert
+  assert.deepEqual(
+    quickLinks.map((link) => link.id),
+    ["website", "show", "rumble"],
+  );
+  assert.deepEqual(sectionIds, ["show"]);
 });
 
 test("priority list stays locked to the approved major-platform order", () => {

@@ -180,6 +180,7 @@ export type {
 
 export interface LinkQuickLinksCustomConfig {
   canonical?: boolean;
+  iconOnly?: boolean;
 }
 
 export interface LinkCustomConfig {

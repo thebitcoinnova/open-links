@@ -9,7 +9,7 @@ import { resolveThemeSelection } from "../lib/theme/theme-registry";
 import { resolveComposition, resolveLinkSections } from "../lib/ui/composition";
 import { resolveFooterPreferences } from "../lib/ui/footer-preferences";
 import { resolveLayoutPreferences } from "../lib/ui/layout-preferences";
-import { resolveProfileQuickLinksState } from "../lib/ui/profile-quick-links";
+import { linksForCardSections, resolveProfileQuickLinksState } from "../lib/ui/profile-quick-links";
 import { resolveTypographyPreferences } from "../lib/ui/typography-preferences";
 import { applyPageSeoMetadata } from "./apply-page-seo";
 import { resolvePaymentCardEffectGalleryMenuHref } from "./index.helpers";
@@ -39,7 +39,7 @@ export const homePageHref = resolveAnalyticsPageHrefFromUrl(
   false,
 );
 export const sections = resolveLinkSections(
-  content.links,
+  linksForCardSections(content.links),
   content.groups,
   composition.grouping,
 ) as LinkSectionData[];

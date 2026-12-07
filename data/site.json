@@ -19,8 +19,12 @@
       "include": {
         "photo": true,
         "profileUrl": true,
-        "linkIds": ["the-bitcoin-nova", "youtube", "x", "the-bitcoin-nova-x"],
+        "linkIds": ["youtube", "x", "the-bitcoin-nova-x"],
         "customUrls": [
+          {
+            "label": "Website",
+            "url": "https://bitcoinnova.store/"
+          },
           {
             "label": "Spotify",
             "url": "https://open.spotify.com/show/TheBitcoinNova"
