@@ -27,7 +27,7 @@ test("built bundle inlines runtime asset and catalog manifests", () => {
 
   // Assert
   assert.doesNotMatch(builtBundle, /import\.meta\.glob/u);
-  assert.match(builtBundle, /cache\/profile-avatar\/profile-avatar\.jpg/u);
+  assert.match(builtBundle, /cache\/profile-avatar\/profile-avatar\.png/u);
   assert.match(builtBundle, /cache\/content-images\//u);
   assert.match(builtBundle, /link:[a-z0-9-]+:image/u);
   assert.match(builtBundle, /club-orange-signup/u);

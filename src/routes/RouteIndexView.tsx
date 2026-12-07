@@ -177,7 +177,7 @@ const RouteNavigation = (props: { controller: RouteIndexController }) => (
   <TopUtilityBar
     title={content.site.title}
     controlsLabel="Site menu"
-    logoPath="branding/bitcoin-nova-coin.png"
+    logoPath="cache/profile-avatar/profile-avatar.png"
     logoAlt="The Bitcoin Nova coin logo"
   >
     <UtilityControlsMenu
