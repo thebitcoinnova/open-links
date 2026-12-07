@@ -327,6 +327,42 @@
       },
       "group": "follow-me",
       "icon": "primal",
+      "custom": {
+        "nostrClients": [
+          {
+            "id": "primal",
+            "label": "Primal",
+            "logo": "/nostr-clients/primal.png",
+            "url": "https://primal.net/p/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr"
+          },
+          {
+            "id": "ditto",
+            "label": "Ditto",
+            "logo": "/nostr-clients/ditto.svg",
+            "url": "https://ditto.pub/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr"
+          },
+          {
+            "id": "nostur",
+            "label": "Nostur",
+            "logo": "/nostr-clients/nostur.jpg",
+            "note": "App Store",
+            "url": "https://apps.apple.com/us/app/nostur-nostr-client/id1672780508"
+          },
+          {
+            "id": "nostrich",
+            "label": "Nostrich",
+            "logo": "/nostr-clients/nostrich.svg",
+            "url": "https://nostrich.org/p/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr"
+          },
+          {
+            "id": "amethyst",
+            "label": "Amethyst",
+            "logo": "/nostr-clients/amethyst.jpg",
+            "note": "Google Play",
+            "url": "https://play.google.com/store/apps/details?id=com.vitorpamplona.amethyst"
+          }
+        ]
+      },
       "id": "nostr",
       "label": "Nostr",
       "metadata": {
