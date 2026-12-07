@@ -18,8 +18,8 @@
       "order": 2
     },
     {
-      "id": "support-tips",
-      "label": "Support & Tips",
+      "id": "book-the-show",
+      "label": "Book the Show",
       "order": 3
     },
     {
@@ -240,33 +240,6 @@
       "url": "https://rumble.com/c/c-7752998"
     },
     {
-      "enabled": true,
-      "group": "support-tips",
-      "id": "tip-staci",
-      "label": "⚡ Tip Staci",
-      "payment": {
-        "effects": {
-          "enabled": false
-        },
-        "rails": [
-          {
-            "address": "staci@conduit.cash",
-            "id": "lightning",
-            "label": "Lightning",
-            "rail": "lightning",
-            "qr": {
-              "logoMode": "custom",
-              "logoUrl": "/payment-logos/conduit.svg",
-              "logoSize": 0.22,
-              "payload": "lightning:staci@conduit.cash"
-            }
-          }
-        ]
-      },
-      "type": "payment",
-      "url": "lightning:staci@conduit.cash"
-    },
-    {
       "custom": {
         "import": {
           "importedAt": "2026-03-18T11:24:40.180Z",
@@ -275,7 +248,7 @@
         }
       },
       "enabled": true,
-      "group": "support-tips",
+      "group": "book-the-show",
       "id": "bookings-thebitcoinnova-gmail-com",
       "label": "bookings.thebitcoinnova@gmail.com",
       "type": "simple",
@@ -392,7 +365,6 @@
     "x",
     "nostr",
     "conduit",
-    "tip-staci",
     "bookings-thebitcoinnova-gmail-com",
     "satoshoes",
     "home-microseed",

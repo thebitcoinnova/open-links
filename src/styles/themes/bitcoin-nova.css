@@ -29,31 +29,31 @@
 :root[data-theme="bitcoin-nova"][data-mode="dark"] {
   --font-display: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
   --font-body: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
-  --surface-bg: #14061f;
-  --surface-panel: #241033;
-  --surface-card: #2a123c;
-  --surface-pill: #35184a;
-  --text-primary: #fff6ea;
-  --text-muted: #e6d3f5;
-  --accent: #ffb15a;
-  --accent-strong: #ffe4b5;
-  --border-subtle: rgb(255 190 120 / 0.32);
-  --border-strong: rgb(255 214 160 / 0.72);
+  --surface-bg: #c44697;
+  --surface-panel: #3a1024;
+  --surface-card: #3a1024;
+  --surface-pill: #4a1830;
+  --text-primary: #fff7ef;
+  --text-muted: #f0d5e2;
+  --accent: #ff8a5b;
+  --accent-strong: #ffe7a3;
+  --border-subtle: rgb(255 214 160 / 0.38);
+  --border-strong: rgb(255 231 163 / 0.78);
 }
 
 :root[data-theme="bitcoin-nova"][data-mode="light"] {
   --font-display: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
   --font-body: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
-  --surface-bg: #fbf6ff;
-  --surface-panel: #ffffff;
-  --surface-card: #f4eaff;
-  --surface-pill: #efe2fb;
-  --text-primary: #2a1033;
-  --text-muted: #5c406e;
-  --accent: #8a4b00;
-  --accent-strong: #6d3a08;
-  --border-subtle: rgb(74 33 92 / 0.22);
-  --border-strong: rgb(138 75 0 / 0.55);
+  --surface-bg: #f7c4b0;
+  --surface-panel: #fff6f1;
+  --surface-card: #fff6f1;
+  --surface-pill: #ffe4d6;
+  --text-primary: #3a1024;
+  --text-muted: #6a3048;
+  --accent: #c43778;
+  --accent-strong: #8d1d4e;
+  --border-subtle: rgb(58 16 36 / 0.22);
+  --border-strong: rgb(196 55 120 / 0.55);
 }
 
 :root[data-theme="bitcoin-nova"] {
@@ -63,26 +63,48 @@
   --shadow-focus: 0 0 0 3px color-mix(in srgb, var(--accent-strong) 80%, transparent);
 }
 
-:root[data-theme="bitcoin-nova"][data-mode="dark"] body {
-  background-color: var(--surface-bg);
-  background-image: url("../../assets/branding/bitcoin-nova-stars.svg"),
-    radial-gradient(ellipse 58% 42% at 0% 0%, rgb(196 48 150 / 0.42), transparent 68%),
-    radial-gradient(ellipse 52% 40% at 100% 0%, rgb(112 36 196 / 0.4), transparent 70%),
-    radial-gradient(ellipse 46% 32% at 78% 100%, rgb(255 122 40 / 0.14), transparent 72%),
-    linear-gradient(180deg, #2c0d42 0%, #160824 42%, #100618 100%);
-  background-repeat: repeat, no-repeat, no-repeat, no-repeat, no-repeat;
-  background-size: 240px 240px, auto, auto, auto, auto;
+:root[data-theme="bitcoin-nova"][data-mode="dark"] body,
+:root[data-theme="bitcoin-nova"][data-mode="light"] body {
+  background-color: #c44697;
+  background-image: url("../../assets/branding/bitcoin-nova-sunset.jpg");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
 }
 
-:root[data-theme="bitcoin-nova"][data-mode="light"] body {
-  background-color: var(--surface-bg);
-  background-image: radial-gradient(
-      ellipse 60% 40% at 0% 0%,
-      rgb(214 160 230 / 0.45),
-      transparent 70%
-    ), radial-gradient(ellipse 50% 36% at 100% 0%, rgb(255 196 140 / 0.35), transparent 68%),
-    linear-gradient(180deg, #fff9f3 0%, var(--surface-bg) 48%, #f4e9fb 100%);
-  background-repeat: no-repeat;
+:root[data-theme="bitcoin-nova"][data-mode="dark"] .top-utility-bar,
+:root[data-theme="bitcoin-nova"][data-mode="dark"] .site-footer {
+  border-radius: 1.2rem;
+  background: rgb(42 12 28 / 0.72);
+}
+
+:root[data-theme="bitcoin-nova"][data-mode="light"] .top-utility-bar,
+:root[data-theme="bitcoin-nova"][data-mode="light"] .site-footer {
+  border-radius: 1.2rem;
+  background: rgb(255 246 241 / 0.88);
+}
+
+:root[data-theme="bitcoin-nova"] .top-utility-bar {
+  padding: 0.35rem 0.7rem;
+}
+
+:root[data-theme="bitcoin-nova"] .site-footer {
+  padding: calc(var(--space-4) * var(--density-scale));
+}
+
+:root[data-theme="bitcoin-nova"] .profile-header {
+  padding: calc(var(--space-5) * var(--density-scale));
+  border: 1px solid rgb(255 231 163 / 0.4);
+  border-radius: 1.4rem;
+  background: rgb(42 12 28 / 0.78);
+  box-shadow: 0 18px 40px rgb(58 16 36 / 0.28);
+  backdrop-filter: blur(10px);
+}
+
+:root[data-theme="bitcoin-nova"][data-mode="light"] .profile-header {
+  border-color: rgb(255 255 255 / 0.7);
+  background: rgb(255 246 241 / 0.88);
+  box-shadow: 0 16px 36px rgb(58 16 36 / 0.16);
 }
 
 :root[data-theme="bitcoin-nova"] .profile-avatar {
@@ -112,18 +134,25 @@
 }
 
 :root[data-theme="bitcoin-nova"] .section-heading {
-  color: var(--accent-strong);
+  display: inline-block;
+  margin-bottom: calc(var(--space-3) * var(--density-scale));
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgb(42 12 28 / 0.78);
+  color: #fff7ef;
 }
 
 :root[data-theme="bitcoin-nova"] .non-payment-card-frame {
-  border-color: color-mix(in srgb, var(--border-subtle) 80%, transparent);
-  background: color-mix(in srgb, var(--surface-card) 94%, black 6%);
-  box-shadow: 0 12px 28px rgb(10 2 18 / 0.28);
+  border-color: rgb(255 231 163 / 0.32);
+  background: rgb(58 16 36 / 0.84);
+  box-shadow: 0 14px 32px rgb(58 16 36 / 0.28);
+  backdrop-filter: blur(8px);
 }
 
 :root[data-theme="bitcoin-nova"][data-mode="light"] .non-payment-card-frame {
-  background: var(--surface-panel);
-  box-shadow: 0 10px 24px rgb(74 33 92 / 0.08);
+  border-color: rgb(255 255 255 / 0.72);
+  background: rgb(255 246 241 / 0.9);
+  box-shadow: 0 12px 28px rgb(58 16 36 / 0.14);
 }
 
 :root[data-theme="bitcoin-nova"] .non-payment-card-frame:hover {

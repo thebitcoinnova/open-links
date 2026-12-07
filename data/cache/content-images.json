@@ -122,22 +122,22 @@
       "bytes": 950370
     },
     "link:the-bitcoin-way:image": {
-      "resolvedPath": "cache/content-images/3c44c2d81c7d1e8982ffc416048a01118206c551f8f9a86584307480014c420f.avif",
+      "resolvedPath": "cache/content-images/the-bitcoin-way.jpg",
       "updatedAt": "2026-04-05T14:26:07.288Z",
-      "contentType": "image/avif",
-      "bytes": 123253
+      "contentType": "image/jpeg",
+      "bytes": 162237
     },
     "link:the-bitcoin-way:ogImage": {
-      "resolvedPath": "cache/content-images/3c44c2d81c7d1e8982ffc416048a01118206c551f8f9a86584307480014c420f.avif",
+      "resolvedPath": "cache/content-images/the-bitcoin-way.jpg",
       "updatedAt": "2026-04-05T14:26:07.391Z",
-      "contentType": "image/avif",
-      "bytes": 123253
+      "contentType": "image/jpeg",
+      "bytes": 162237
     },
     "link:the-bitcoin-way:twitterImage": {
-      "resolvedPath": "cache/content-images/3c44c2d81c7d1e8982ffc416048a01118206c551f8f9a86584307480014c420f.avif",
+      "resolvedPath": "cache/content-images/the-bitcoin-way.jpg",
       "updatedAt": "2026-04-05T14:26:07.431Z",
-      "contentType": "image/avif",
-      "bytes": 123253
+      "contentType": "image/jpeg",
+      "bytes": 162237
     },
     "link:altair-tech:image": {
       "resolvedPath": "cache/content-images/e328c31069259940caf6c39d8fad7f664b40fe4b323721098253bdbf1ea67cfe.jpg",
