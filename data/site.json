@@ -41,7 +41,7 @@
     "seo": {
       "canonicalBaseUrl": "https://links.thebitcoinnova.com/",
       "defaults": {
-        "description": "Real people. Real conviction. Real Bitcoin journeys. Hosted by Staci Costopoulos, Head of Community at Conduit.",
+        "description": "Staci Costopoulos — Host of The Bitcoin Nova Podcast, co-host of Conduit Open Bazaar and The Hive Minded Podcast, and Head of Community at conduit.market.",
         "title": "The Bitcoin Nova Podcast"
       },
       "socialImageFallback": "/generated/seo/social-preview.png"

@@ -27,7 +27,7 @@
         "image": "https://bitcoinsovryn.com/cdn/shop/files/Logo_BitcoinSovryn_HeadBanner.png?v=1785658247&width=500",
         "sourceLabel": "bitcoinsovryn.com"
       },
-      "etag": "\"sfr:computation:v2:500a84672bec1501cd8e86fff48f272f080d9e69b65f1a5a7b17ba97ccf59e62:faf83fe815fa15c4b32d5d4883b65a4a\""
+      "etag": "\"sfr:computation:v2:500a84672bec1501cd8e86fff48f272f080d9e69b65f1a5a7b17ba97ccf59e62:e968fee14a158933a2d15f50b596c4bc\""
     },
     "club-orange": {
       "linkId": "club-orange",
@@ -116,13 +116,13 @@
         "twitterImage": "https://microseed.io/wp-content/uploads/2025/08/IMG_1276-2-rotated.jpg",
         "sourceLabel": "microseed.io"
       },
-      "lastModified": "Fri, 08 May 2026 22:34:55 GMT"
+      "lastModified": "Mon, 07 Dec 2026 04:54:07 GMT"
     },
     "live-with-the-hive-podcast": {
       "linkId": "live-with-the-hive-podcast",
-      "sourceUrl": "https://www.youtube.com/@HiveMinded21/about",
-      "capturedAt": "2026-04-01T09:40:23.555Z",
-      "updatedAt": "2026-12-07T04:31:32.991Z",
+      "sourceUrl": "https://www.youtube.com/@hiveminded21/about",
+      "capturedAt": "2026-12-07T04:52:46.606Z",
+      "updatedAt": "2026-12-07T04:52:46.606Z",
       "metadata": {
         "title": "Hive Minded",
         "description": "The Hive Minded is created and hosted by Staci Costopoulos, creator of The Bitcoin Nova.The Hive Minded is a Bitcoin hangout. Real conversations, reactions, ...",
@@ -197,17 +197,6 @@
         "sourceLabel": "bitcoinnova.store"
       },
       "etag": "W/\"3281fef1c1d94f85b39201ec3a58a0ae\""
-    },
-    "the-bitcoin-nova-podcast-on-amazon-music": {
-      "linkId": "the-bitcoin-nova-podcast-on-amazon-music",
-      "sourceUrl": "https://music.amazon.com/podcasts/9d4d6b00-3b5f-4bfa-93d6-b40bf4e12a69/the-bitcoin-nova-podcast",
-      "capturedAt": "2026-12-07T04:35:50.543Z",
-      "updatedAt": "2026-12-07T04:35:50.543Z",
-      "metadata": {
-        "title": "Amazon Music",
-        "sourceLabel": "music.amazon.com"
-      },
-      "etag": "W/\"5e40-NpTN2cTHeEk2/RD3rUWkMTwi0N4\""
     },
     "the-bitcoin-nova-x": {
       "linkId": "the-bitcoin-nova-x",
