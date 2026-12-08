@@ -1,24 +1,6 @@
 {
-  "generatedAt": "2026-12-07T04:36:11.631Z",
+  "generatedAt": "2026-12-08T19:29:33.966Z",
   "bySlot": {
-    "link:the-bitcoin-nova:image": {
-      "resolvedPath": "cache/content-images/4a992fc355aded365589d438e23b1e86c41f1ed53c4a6674644178fe002bec65.png",
-      "updatedAt": "2026-05-21T12:43:08.029Z",
-      "contentType": "image/png",
-      "bytes": 310095
-    },
-    "link:the-bitcoin-nova:ogImage": {
-      "resolvedPath": "cache/content-images/4a992fc355aded365589d438e23b1e86c41f1ed53c4a6674644178fe002bec65.png",
-      "updatedAt": "2026-05-21T12:43:08.165Z",
-      "contentType": "image/png",
-      "bytes": 310095
-    },
-    "link:the-bitcoin-nova:twitterImage": {
-      "resolvedPath": "cache/content-images/4a992fc355aded365589d438e23b1e86c41f1ed53c4a6674644178fe002bec65.png",
-      "updatedAt": "2026-05-21T12:43:08.187Z",
-      "contentType": "image/png",
-      "bytes": 310095
-    },
     "link:home-bitcoin-black-sheep:image": {
       "resolvedPath": "cache/content-images/e007ce6478a3900b23f50162201776df07642ca6abb639b4b5db44048cb39ffb.png",
       "updatedAt": "2026-04-01T08:40:23.950Z",
@@ -28,24 +10,6 @@
     "link:live-with-the-hive-podcast:image": {
       "resolvedPath": "cache/content-images/6be4b8b857a138801b8b3b51bb0add4f87db6c109a0b8af68ca7a5ea2e797d0b.jpg",
       "updatedAt": "2026-12-07T04:36:08.561Z",
-      "contentType": "image/jpeg",
-      "bytes": 100682
-    },
-    "link:live-with-the-hive-podcast:profileImage": {
-      "resolvedPath": "cache/content-images/6be4b8b857a138801b8b3b51bb0add4f87db6c109a0b8af68ca7a5ea2e797d0b.jpg",
-      "updatedAt": "2026-12-07T04:36:08.633Z",
-      "contentType": "image/jpeg",
-      "bytes": 100682
-    },
-    "link:live-with-the-hive-podcast:ogImage": {
-      "resolvedPath": "cache/content-images/6be4b8b857a138801b8b3b51bb0add4f87db6c109a0b8af68ca7a5ea2e797d0b.jpg",
-      "updatedAt": "2026-12-07T04:36:08.644Z",
-      "contentType": "image/jpeg",
-      "bytes": 100682
-    },
-    "link:live-with-the-hive-podcast:twitterImage": {
-      "resolvedPath": "cache/content-images/6be4b8b857a138801b8b3b51bb0add4f87db6c109a0b8af68ca7a5ea2e797d0b.jpg",
-      "updatedAt": "2026-12-07T04:36:08.651Z",
       "contentType": "image/jpeg",
       "bytes": 100682
     },
@@ -122,22 +86,22 @@
       "bytes": 950370
     },
     "link:the-bitcoin-way:image": {
-      "resolvedPath": "cache/content-images/the-bitcoin-way.jpg",
-      "updatedAt": "2026-04-05T14:26:07.288Z",
-      "contentType": "image/jpeg",
-      "bytes": 162237
+      "resolvedPath": "cache/content-images/3c44c2d81c7d1e8982ffc416048a01118206c551f8f9a86584307480014c420f.avif",
+      "updatedAt": "2026-12-08T19:29:29.324Z",
+      "contentType": "image/avif",
+      "bytes": 123253
     },
     "link:the-bitcoin-way:ogImage": {
-      "resolvedPath": "cache/content-images/the-bitcoin-way.jpg",
-      "updatedAt": "2026-04-05T14:26:07.391Z",
-      "contentType": "image/jpeg",
-      "bytes": 162237
+      "resolvedPath": "cache/content-images/3c44c2d81c7d1e8982ffc416048a01118206c551f8f9a86584307480014c420f.avif",
+      "updatedAt": "2026-12-08T19:29:29.427Z",
+      "contentType": "image/avif",
+      "bytes": 123253
     },
     "link:the-bitcoin-way:twitterImage": {
-      "resolvedPath": "cache/content-images/the-bitcoin-way.jpg",
-      "updatedAt": "2026-04-05T14:26:07.431Z",
-      "contentType": "image/jpeg",
-      "bytes": 162237
+      "resolvedPath": "cache/content-images/3c44c2d81c7d1e8982ffc416048a01118206c551f8f9a86584307480014c420f.avif",
+      "updatedAt": "2026-12-08T19:29:29.448Z",
+      "contentType": "image/avif",
+      "bytes": 123253
     },
     "link:altair-tech:image": {
       "resolvedPath": "cache/content-images/e328c31069259940caf6c39d8fad7f664b40fe4b323721098253bdbf1ea67cfe.jpg",
@@ -205,18 +169,6 @@
       "contentType": "image/jpeg",
       "bytes": 193123
     },
-    "link:audible-the-bitcoin-nova-podcast:image": {
-      "resolvedPath": "cache/content-images/80eac3715e52ca766c4d83bb3a2b3e81781ee09dd8cd6a9179b77dd7a506c628.jpg",
-      "updatedAt": "2026-09-27T12:47:51.676Z",
-      "contentType": "image/jpeg",
-      "bytes": 77522
-    },
-    "link:the-bitcoin-nova-podcast-on-amazon-music:image": {
-      "resolvedPath": "cache/content-images/80eac3715e52ca766c4d83bb3a2b3e81781ee09dd8cd6a9179b77dd7a506c628.jpg",
-      "updatedAt": "2026-09-27T12:47:51.997Z",
-      "contentType": "image/jpeg",
-      "bytes": 77522
-    },
     "link:rumble:image": {
       "resolvedPath": "cache/content-images/0a1c23169a2aa426138b20ec24e2115c30e58845cedf80a7d33a768c793af547.jpg",
       "updatedAt": "2026-04-02T07:27:41.344Z",
@@ -236,50 +188,32 @@
       "bytes": 73958
     },
     "link:youtube:image": {
-      "resolvedPath": "cache/content-images/690e05630affbbf5f894fd5080c1f91c4165d0dfadc43bd547b181ee32919848.jpg",
-      "updatedAt": "2026-12-07T04:36:10.625Z",
+      "resolvedPath": "cache/content-images/01eccf71610f488364ffdfb919b2fbe6c22192b86b1ec8b27d26c40e9cf7223a.jpg",
+      "updatedAt": "2026-12-08T19:29:31.908Z",
       "contentType": "image/jpeg",
-      "bytes": 183034
+      "bytes": 115592
     },
     "link:youtube:profileImage": {
-      "resolvedPath": "cache/content-images/690e05630affbbf5f894fd5080c1f91c4165d0dfadc43bd547b181ee32919848.jpg",
-      "updatedAt": "2026-12-07T04:36:10.632Z",
+      "resolvedPath": "cache/content-images/01eccf71610f488364ffdfb919b2fbe6c22192b86b1ec8b27d26c40e9cf7223a.jpg",
+      "updatedAt": "2026-12-08T19:29:32.002Z",
       "contentType": "image/jpeg",
-      "bytes": 183034
+      "bytes": 115592
     },
     "link:youtube:ogImage": {
-      "resolvedPath": "cache/content-images/690e05630affbbf5f894fd5080c1f91c4165d0dfadc43bd547b181ee32919848.jpg",
-      "updatedAt": "2026-12-07T04:36:10.638Z",
+      "resolvedPath": "cache/content-images/01eccf71610f488364ffdfb919b2fbe6c22192b86b1ec8b27d26c40e9cf7223a.jpg",
+      "updatedAt": "2026-12-08T19:29:32.031Z",
       "contentType": "image/jpeg",
-      "bytes": 183034
+      "bytes": 115592
     },
     "link:youtube:twitterImage": {
-      "resolvedPath": "cache/content-images/690e05630affbbf5f894fd5080c1f91c4165d0dfadc43bd547b181ee32919848.jpg",
-      "updatedAt": "2026-12-07T04:36:10.644Z",
+      "resolvedPath": "cache/content-images/01eccf71610f488364ffdfb919b2fbe6c22192b86b1ec8b27d26c40e9cf7223a.jpg",
+      "updatedAt": "2026-12-08T19:29:32.059Z",
       "contentType": "image/jpeg",
-      "bytes": 183034
+      "bytes": 115592
     },
     "link:conduit-open-bazaar-youtube:image": {
       "resolvedPath": "cache/content-images/fa3b4ae62c6e3713980b2767027ba95309ec62357d6b202d4fd22afff08b9544.jpg",
       "updatedAt": "2026-12-07T04:36:10.649Z",
-      "contentType": "image/jpeg",
-      "bytes": 123986
-    },
-    "link:conduit-open-bazaar-youtube:profileImage": {
-      "resolvedPath": "cache/content-images/fa3b4ae62c6e3713980b2767027ba95309ec62357d6b202d4fd22afff08b9544.jpg",
-      "updatedAt": "2026-12-07T04:36:10.808Z",
-      "contentType": "image/jpeg",
-      "bytes": 123986
-    },
-    "link:conduit-open-bazaar-youtube:ogImage": {
-      "resolvedPath": "cache/content-images/fa3b4ae62c6e3713980b2767027ba95309ec62357d6b202d4fd22afff08b9544.jpg",
-      "updatedAt": "2026-12-07T04:36:10.815Z",
-      "contentType": "image/jpeg",
-      "bytes": 123986
-    },
-    "link:conduit-open-bazaar-youtube:twitterImage": {
-      "resolvedPath": "cache/content-images/fa3b4ae62c6e3713980b2767027ba95309ec62357d6b202d4fd22afff08b9544.jpg",
-      "updatedAt": "2026-12-07T04:36:10.821Z",
       "contentType": "image/jpeg",
       "bytes": 123986
     },
@@ -301,35 +235,11 @@
       "contentType": "image/jpeg",
       "bytes": 47870
     },
-    "link:x:profileImage": {
-      "resolvedPath": "cache/content-images/fb9360f1c410ee679103cc47ec734e1ba5fbcb6f71dcbe90bd6d8ae0b17d9d8b.jpg",
-      "updatedAt": "2026-12-07T04:36:11.605Z",
-      "contentType": "image/jpeg",
-      "bytes": 47870
-    },
     "link:nostr:image": {
-      "resolvedPath": "cache/content-images/staci-nostr.jpg",
-      "updatedAt": "2026-12-07T05:10:00.000Z",
-      "contentType": "image/jpeg",
-      "bytes": 157993
-    },
-    "link:nostr:profileImage": {
-      "resolvedPath": "cache/content-images/staci-nostr.jpg",
-      "updatedAt": "2026-12-07T05:10:00.000Z",
-      "contentType": "image/jpeg",
-      "bytes": 157993
-    },
-    "link:nostr:ogImage": {
-      "resolvedPath": "cache/content-images/staci-nostr.jpg",
-      "updatedAt": "2026-12-07T05:10:00.000Z",
-      "contentType": "image/jpeg",
-      "bytes": 157993
-    },
-    "link:nostr:twitterImage": {
-      "resolvedPath": "cache/content-images/staci-nostr.jpg",
-      "updatedAt": "2026-12-07T05:10:00.000Z",
-      "contentType": "image/jpeg",
-      "bytes": 157993
+      "resolvedPath": "cache/content-images/82829357099b876df0f6de4eb24143c35d0b6903f639ad08377ce35af5fa4e93.gif",
+      "updatedAt": "2026-12-08T19:29:33.242Z",
+      "contentType": "image/gif",
+      "bytes": 6881650
     }
   }
 }

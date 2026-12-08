@@ -1,18 +1,42 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T04:37:22.326Z",
+  "updatedAt": "2026-12-08T19:29:34.437Z",
   "entries": [
     {
+      "linkId": "conduit-open-bazaar-youtube",
+      "label": "Conduit Open Bazaar on YouTube",
+      "platform": "conduit-open-bazaar-youtube",
+      "handle": "conduitmarket",
+      "canonicalUrl": "https://www.youtube.com/@ConduitMarket",
+      "audienceKind": "subscribers",
+      "csvPath": "history/followers/conduit-open-bazaar-youtube.csv",
+      "latestAudienceCount": 12,
+      "latestAudienceCountRaw": "12 subscribers",
+      "latestObservedAt": "2026-12-08T19:29:34.437Z"
+    },
+    {
       "linkId": "live-with-the-hive-podcast",
-      "label": "Hive Minded YouTube",
+      "label": "The Hive Minded Podcast on YouTube",
       "platform": "live-with-the-hive-podcast",
       "handle": "hiveminded21",
-      "canonicalUrl": "https://www.youtube.com/@HiveMinded21",
+      "canonicalUrl": "https://www.youtube.com/@hiveminded21",
       "audienceKind": "subscribers",
       "csvPath": "history/followers/live-with-the-hive-podcast.csv",
-      "latestAudienceCount": 659,
-      "latestAudienceCountRaw": "659 subscribers",
-      "latestObservedAt": "2026-10-13T14:54:16.899Z"
+      "latestAudienceCount": 653,
+      "latestAudienceCountRaw": "653 subscribers",
+      "latestObservedAt": "2026-12-08T19:29:34.437Z"
+    },
+    {
+      "linkId": "nostr",
+      "label": "Nostr",
+      "platform": "primal",
+      "handle": "staci",
+      "canonicalUrl": "https://primal.net/p/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr",
+      "audienceKind": "followers",
+      "csvPath": "history/followers/nostr.csv",
+      "latestAudienceCount": 666,
+      "latestAudienceCountRaw": "666 followers",
+      "latestObservedAt": "2026-12-08T19:29:34.437Z"
     },
     {
       "linkId": "rumble",
@@ -24,7 +48,7 @@
       "csvPath": "history/followers/rumble.csv",
       "latestAudienceCount": 23,
       "latestAudienceCountRaw": "23 Followers",
-      "latestObservedAt": "2026-10-13T14:54:16.899Z"
+      "latestObservedAt": "2026-12-08T19:29:34.437Z"
     },
     {
       "linkId": "the-bitcoin-nova-x",
