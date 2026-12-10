@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:06:17.073Z",
+  "generatedAt": "2026-12-10T23:51:45.423Z",
   "links": {
     "home-bitcoin-black-sheep": {
       "metadata": {
@@ -102,8 +102,8 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-08T19:13:46.307Z"
+        "enrichmentReason": "public_cache",
+        "enrichedAt": "2026-04-07T10:37:09.694Z"
       }
     },
     "altair-tech": {

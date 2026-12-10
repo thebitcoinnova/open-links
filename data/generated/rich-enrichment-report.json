@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:06:17.073Z",
+  "generatedAt": "2026-12-10T23:51:45.423Z",
   "strict": true,
   "summary": {
     "total": 17,
@@ -47,7 +47,7 @@
         "handle": "hiveminded21",
         "enrichmentStatus": "skipped",
         "enrichmentReason": "enrichment_disabled",
-        "enrichedAt": "2026-12-09T22:06:17.073Z",
+        "enrichedAt": "2026-12-10T23:51:45.423Z",
         "profileDescription": "Hive Minded is Staci Costopoulos's Bitcoin roundtable and reaction channel, built around live hangs, sharp commentary, laughter, and group energy with people deep in the Bitcoin space. It extends The Bitcoin Nova ecosystem with raw conversation, community signal, and grassroots connection instead of polished talking points.",
         "profileImage": "/profile-photos/hive-minded-youtube.jpg",
         "subscribersCount": 653,
@@ -62,7 +62,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 173.31711,
+      "durationMs": 348.197842,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully.",
       "remediation": "No action required.",
@@ -75,7 +75,7 @@
         "sourceLabel": "fountain.fm",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-09T22:06:17.073Z"
+        "enrichedAt": "2026-12-10T23:51:45.423Z"
       },
       "blocking": false
     },
@@ -85,7 +85,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 130.239375,
+      "durationMs": 72.60841300000004,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully.",
       "remediation": "No action required.",
@@ -98,7 +98,7 @@
         "sourceLabel": "satoshoes.co.uk",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-09T22:06:17.073Z"
+        "enrichedAt": "2026-12-10T23:51:45.423Z"
       },
       "blocking": false,
       "referral": {
@@ -116,7 +116,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 1177.9641219999994,
+      "durationMs": 1456.580102,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully.",
       "remediation": "No action required.",
@@ -129,7 +129,7 @@
         "sourceLabel": "content.thebitcoinadviser.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-09T22:06:17.073Z"
+        "enrichedAt": "2026-12-10T23:51:45.423Z"
       },
       "blocking": false
     },
@@ -139,7 +139,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 2861.9069770000006,
+      "durationMs": 1571.6671860000006,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully.",
       "remediation": "No action required.",
@@ -152,7 +152,7 @@
         "sourceLabel": "microseed.io",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-09T22:06:17.073Z"
+        "enrichedAt": "2026-12-10T23:51:45.423Z"
       },
       "blocking": false,
       "referral": {
@@ -168,12 +168,12 @@
       "linkId": "the-bitcoin-way",
       "url": "http://www.thebitcoinway.com/bitcoinnova",
       "status": "fetched",
-      "reason": "metadata_complete",
+      "reason": "public_cache",
       "attempts": 2,
-      "durationMs": 441.3174599999984,
-      "statusCode": 200,
-      "message": "Preview metadata fetched successfully. Stable public-cache persistence was skipped for this run, so generated output uses the freshly fetched metadata while the tracked cache manifest stays unchanged.",
-      "remediation": "Run `bun run enrich:rich:strict:write-cache` to persist the updated public cache entry.",
+      "durationMs": 263.6034760000002,
+      "statusCode": 304,
+      "message": "Using committed public cache metadata.",
+      "remediation": "No action required. Stable public-cache refreshes are explicit; run `bun run enrich:rich:strict:write-cache` when you want to persist fetched public metadata changes.",
       "metadata": {
         "title": "Bitcoin Nova – Bitcoin YouTube Channel",
         "description": "See what Bitcoin Nova has to say about us. Real feedback from someone securing their Bitcoin the right way.",
@@ -182,10 +182,12 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-09T22:06:17.073Z"
+        "enrichmentReason": "public_cache",
+        "enrichedAt": "2026-04-07T10:37:09.694Z"
       },
-      "blocking": false
+      "blocking": false,
+      "cacheKey": "the-bitcoin-way",
+      "cacheCapturedAt": "2026-04-07T10:37:09.694Z"
     },
     {
       "linkId": "altair-tech",
@@ -193,7 +195,7 @@
       "status": "fetched",
       "reason": "public_cache",
       "attempts": 2,
-      "durationMs": 159.69008899999972,
+      "durationMs": 126.96514699999898,
       "statusCode": 304,
       "message": "Using committed public cache metadata.",
       "remediation": "No action required. Stable public-cache refreshes are explicit; run `bun run enrich:rich:strict:write-cache` when you want to persist fetched public metadata changes.",
@@ -226,7 +228,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 260.9923680000029,
+      "durationMs": 255.47296700000152,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully. Stable public-cache persistence was skipped for this run, so generated output uses the freshly fetched metadata while the tracked cache manifest stays unchanged.",
       "remediation": "Run `bun run enrich:rich:strict:write-cache` to persist the updated public cache entry.",
@@ -237,7 +239,7 @@
         "sourceLabel": "bitcoinsovryn.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-09T22:06:17.073Z"
+        "enrichedAt": "2026-12-10T23:51:45.423Z"
       },
       "blocking": false,
       "referral": {
@@ -255,7 +257,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 185.40264200000092,
+      "durationMs": 104.89430999999968,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully.",
       "remediation": "No action required.",
@@ -268,7 +270,7 @@
         "sourceLabel": "conduit.market",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-09T22:06:17.073Z"
+        "enrichedAt": "2026-12-10T23:51:45.423Z"
       },
       "blocking": false
     },
@@ -278,7 +280,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 213.59646900000007,
+      "durationMs": 340.6307479999996,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully.",
       "remediation": "No action required.",
@@ -292,7 +294,7 @@
         "sourceLabel": "signup.cluborange.org",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-09T22:06:17.073Z",
+        "enrichedAt": "2026-12-10T23:51:45.423Z",
         "profileDescription": "Chicago hairstylist. https://www.angieshairstudio.us/ Accepting Bitcoin for payment.",
         "profileImage": "https://orange-pill-app-dev.s3.amazonaws.com/avatars/b5d546cd-01af-4c37-bd52-a3d64953606c"
       },
@@ -342,7 +344,7 @@
       "status": "fetched",
       "reason": "public_cache",
       "attempts": 2,
-      "durationMs": 362.8345640000007,
+      "durationMs": 362.6321489999973,
       "statusCode": 403,
       "message": "Public metadata fetch failed; using stale committed public cache metadata.",
       "remediation": "Transient fetch failure. Re-run `bun run enrich:rich:strict` later for fresh generated output for 'rumble', then use `bun run enrich:rich:strict:write-cache` if you want to persist the recovered public cache entry.",
@@ -373,7 +375,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 604.576044999998,
+      "durationMs": 634.4419439999983,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully.",
       "remediation": "No action required.",
@@ -387,7 +389,7 @@
         "sourceLabel": "youtube.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-09T22:06:17.073Z",
+        "enrichedAt": "2026-12-10T23:51:45.423Z",
         "profileImage": "https://yt3.googleusercontent.com/jn0rIj9kpHfpJ_knu17YJE4p_1fbneD-YJZnQiFhenzPQiRbeJ6fGtNl9Lvl5m5_y6uX9S7Q=s900-c-k-c0x00ffffff-no-rj",
         "subscribersCount": 40600,
         "subscribersCountRaw": "40.6K subscribers"
@@ -411,7 +413,7 @@
         "handle": "conduitmarket",
         "enrichmentStatus": "skipped",
         "enrichmentReason": "enrichment_disabled",
-        "enrichedAt": "2026-12-09T22:06:17.073Z",
+        "enrichedAt": "2026-12-10T23:51:45.423Z",
         "profileDescription": "Conduit Open Bazaar is an open conversation about building the future of commerce.",
         "profileImage": "/profile-photos/conduit-open-bazaar-youtube.jpg",
         "subscribersCount": 12,
@@ -496,7 +498,7 @@
         "handle": "staci",
         "enrichmentStatus": "skipped",
         "enrichmentReason": "enrichment_disabled",
-        "enrichedAt": "2026-12-09T22:06:17.073Z",
+        "enrichedAt": "2026-12-10T23:51:45.423Z",
         "profileDescription": "NIP-05 staci@conduit.market",
         "profileImage": "/profile-photos/staci-nostr.jpg"
       },
