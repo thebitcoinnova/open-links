@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:51:45.423Z",
+  "generatedAt": "2026-12-12T00:08:15.474Z",
   "links": {
     "home-bitcoin-black-sheep": {
       "metadata": {
@@ -102,8 +102,8 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-04-07T10:37:09.694Z"
+        "enrichmentReason": "metadata_complete",
+        "enrichedAt": "2026-12-12T00:01:46.651Z"
       }
     },
     "altair-tech": {
@@ -267,13 +267,13 @@
         "sourceLabel": "x.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-09-06T11:28:36.222Z",
+        "enrichedAt": "2026-12-12T00:07:29.464Z",
         "profileDescription": "Head of Community at Sell.conduit.market Host of The Bitcoin Nova Podcast @Stacingsats Links.thebitcoinnova.com",
         "profileImage": "https://unavatar.io/x/TheBitcoinNova",
-        "followersCount": 684,
-        "followersCountRaw": "684 Followers",
-        "followingCount": 664,
-        "followingCountRaw": "664 Following"
+        "followersCount": 714,
+        "followersCountRaw": "714 Followers",
+        "followingCount": 688,
+        "followingCountRaw": "688 Following"
       }
     },
     "x": {
@@ -285,13 +285,13 @@
         "sourceLabel": "x.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-09-12T11:32:29.767Z",
+        "enrichedAt": "2026-12-12T00:07:43.998Z",
         "profileDescription": "🎙️ Host of @TheBitcoinNova | The Bitcoin Army Community Leader | Head of Community @Conduit_market 💜 Connecting energy, creating a brighter world ✨",
         "profileImage": "/profile-photos/stacing-sats-x.jpg",
-        "followersCount": 5893,
-        "followersCountRaw": "5,893 Followers",
-        "followingCount": 4592,
-        "followingCountRaw": "4,592 Following"
+        "followersCount": 5870,
+        "followersCountRaw": "5,870 Followers",
+        "followingCount": 4699,
+        "followingCountRaw": "4,699 Following"
       }
     },
     "nostr": {

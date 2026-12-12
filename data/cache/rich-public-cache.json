@@ -14,7 +14,7 @@
         "twitterImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "sourceLabel": "altairtech.io"
       },
-      "lastModified": "Thu, 10 Dec 2026 22:53:11 GMT"
+      "lastModified": "Fri, 11 Dec 2026 22:44:42 GMT"
     },
     "bitcoin-sovryn": {
       "linkId": "bitcoin-sovryn",
@@ -27,7 +27,7 @@
         "image": "https://bitcoinsovryn.com/cdn/shop/files/Logo_BitcoinSovryn_HeadBanner.png?v=1785658247&width=500",
         "sourceLabel": "bitcoinsovryn.com"
       },
-      "etag": "\"sfr:computation:v2:3d7ba8f5f3fc2abc3b40b7f2910910248a647d9cd47e9ae97b230a79cf0403c5:84ed47880c34d9309625bd8728758982\""
+      "etag": "\"sfr:computation:v2:ca7b1f144890b21ed9343c1127d2034affb46869a65122c0a7579062938b9dd9:6b8f52424f318a724277ca7b1ec4413f\""
     },
     "club-orange": {
       "linkId": "club-orange",
@@ -122,7 +122,7 @@
       "linkId": "live-with-the-hive-podcast",
       "sourceUrl": "https://www.youtube.com/@hiveminded21/about",
       "capturedAt": "2026-12-07T04:52:46.606Z",
-      "updatedAt": "2026-12-10T23:41:14.744Z",
+      "updatedAt": "2026-12-12T00:02:11.609Z",
       "metadata": {
         "title": "Hive Minded",
         "description": "The Hive Minded is created and hosted by Staci Costopoulos, creator of The Bitcoin Nova.The Hive Minded is a Bitcoin hangout. Real conversations, reactions, ...",
@@ -131,8 +131,8 @@
         "twitterImage": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
         "sourceLabel": "youtube.com",
         "profileImage": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
-        "subscribersCount": 651,
-        "subscribersCountRaw": "651 subscribers"
+        "subscribersCount": 40600,
+        "subscribersCountRaw": "40.6K subscribers"
       }
     },
     "nostr": {
@@ -221,7 +221,7 @@
       "linkId": "the-bitcoin-nova-x",
       "sourceUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fthebitcoinnova&omit_script=true&hide_thread=true&dnt=true",
       "capturedAt": "2026-05-08T22:08:31.327Z",
-      "updatedAt": "2026-09-06T11:28:36.222Z",
+      "updatedAt": "2026-12-12T00:07:29.464Z",
       "metadata": {
         "title": "@TheBitcoinNova on X",
         "description": "Posts and updates from @TheBitcoinNova on X.",
@@ -229,12 +229,12 @@
         "image": "https://unavatar.io/x/TheBitcoinNova",
         "sourceLabel": "x.com",
         "profileImage": "https://unavatar.io/x/TheBitcoinNova",
-        "followersCount": 684,
-        "followersCountRaw": "684 Followers",
-        "followingCount": 664,
-        "followingCountRaw": "664 Following"
+        "followersCount": 714,
+        "followersCountRaw": "714 Followers",
+        "followingCount": 688,
+        "followingCountRaw": "688 Following"
       },
-      "lastModified": "Thu, 10 Dec 2026 23:41:14 GMT"
+      "lastModified": "Sat, 12 Dec 2026 00:02:11 GMT"
     },
     "the-bitcoin-way": {
       "linkId": "the-bitcoin-way",
@@ -249,13 +249,13 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com"
       },
-      "lastModified": "Thu, 10 Dec 2026 23:41:12 GMT"
+      "lastModified": "Sat, 12 Dec 2026 00:02:08 GMT"
     },
     "x": {
       "linkId": "x",
       "sourceUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fstacingsats&omit_script=true&hide_thread=true&dnt=true",
       "capturedAt": "2026-07-23T17:26:18.572Z",
-      "updatedAt": "2026-09-12T11:32:29.767Z",
+      "updatedAt": "2026-12-12T00:07:43.998Z",
       "metadata": {
         "title": "@StacingSats on X",
         "description": "Posts and updates from @StacingSats on X.",
@@ -263,12 +263,12 @@
         "image": "https://unavatar.io/x/StacingSats",
         "sourceLabel": "x.com",
         "profileImage": "https://unavatar.io/x/StacingSats",
-        "followersCount": 5893,
-        "followersCountRaw": "5,893 Followers",
-        "followingCount": 4592,
-        "followingCountRaw": "4,592 Following"
+        "followersCount": 5870,
+        "followersCountRaw": "5,870 Followers",
+        "followingCount": 4699,
+        "followingCountRaw": "4,699 Following"
       },
-      "lastModified": "Thu, 10 Dec 2026 23:41:14 GMT"
+      "lastModified": "Sat, 12 Dec 2026 00:02:11 GMT"
     },
     "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno": {
       "linkId": "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno",

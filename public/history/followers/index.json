@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T23:52:12.331Z",
+  "updatedAt": "2026-12-12T00:08:50.976Z",
   "entries": [
     {
       "linkId": "conduit-open-bazaar-youtube",
@@ -12,7 +12,7 @@
       "csvPath": "history/followers/conduit-open-bazaar-youtube.csv",
       "latestAudienceCount": 12,
       "latestAudienceCountRaw": "12 subscribers",
-      "latestObservedAt": "2026-12-10T23:52:12.331Z"
+      "latestObservedAt": "2026-12-12T00:08:50.976Z"
     },
     {
       "linkId": "live-with-the-hive-podcast",
@@ -24,7 +24,7 @@
       "csvPath": "history/followers/live-with-the-hive-podcast.csv",
       "latestAudienceCount": 653,
       "latestAudienceCountRaw": "653 subscribers",
-      "latestObservedAt": "2026-12-10T23:52:12.331Z"
+      "latestObservedAt": "2026-12-12T00:08:50.976Z"
     },
     {
       "linkId": "nostr",
@@ -48,7 +48,7 @@
       "csvPath": "history/followers/rumble.csv",
       "latestAudienceCount": 23,
       "latestAudienceCountRaw": "23 Followers",
-      "latestObservedAt": "2026-12-10T23:52:12.331Z"
+      "latestObservedAt": "2026-12-12T00:08:50.976Z"
     },
     {
       "linkId": "the-bitcoin-nova-x",
@@ -58,9 +58,9 @@
       "canonicalUrl": "https://x.com/TheBitcoinNova",
       "audienceKind": "followers",
       "csvPath": "history/followers/the-bitcoin-nova-x.csv",
-      "latestAudienceCount": 684,
-      "latestAudienceCountRaw": "684 Followers",
-      "latestObservedAt": "2026-09-14T13:40:40.516Z"
+      "latestAudienceCount": 714,
+      "latestAudienceCountRaw": "714 Followers",
+      "latestObservedAt": "2026-12-12T00:08:50.976Z"
     },
     {
       "linkId": "x",
@@ -70,9 +70,9 @@
       "canonicalUrl": "https://x.com/StacingSats",
       "audienceKind": "followers",
       "csvPath": "history/followers/x.csv",
-      "latestAudienceCount": 5893,
-      "latestAudienceCountRaw": "5,893 Followers",
-      "latestObservedAt": "2026-09-12T11:33:19.751Z"
+      "latestAudienceCount": 5870,
+      "latestAudienceCountRaw": "5,870 Followers",
+      "latestObservedAt": "2026-12-12T00:08:50.976Z"
     },
     {
       "linkId": "youtube",
@@ -84,7 +84,7 @@
       "csvPath": "history/followers/youtube.csv",
       "latestAudienceCount": 40600,
       "latestAudienceCountRaw": "40.6K subscribers",
-      "latestObservedAt": "2026-12-10T23:52:12.331Z"
+      "latestObservedAt": "2026-12-12T00:08:50.976Z"
     }
   ]
 }
