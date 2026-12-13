@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:06:26.122Z",
+  "generatedAt": "2026-12-13T22:34:19.877Z",
   "links": {
     "home-bitcoin-black-sheep": {
       "metadata": {
@@ -267,13 +267,13 @@
         "sourceLabel": "x.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-12-12T00:07:29.464Z",
+        "enrichedAt": "2026-12-13T22:33:39.710Z",
         "profileDescription": "Head of Community at Sell.conduit.market Host of The Bitcoin Nova Podcast @Stacingsats Links.thebitcoinnova.com",
         "profileImage": "https://unavatar.io/x/TheBitcoinNova",
-        "followersCount": 714,
-        "followersCountRaw": "714 Followers",
-        "followingCount": 688,
-        "followingCountRaw": "688 Following"
+        "followersCount": 713,
+        "followersCountRaw": "713 Followers",
+        "followingCount": 687,
+        "followingCountRaw": "687 Following"
       }
     },
     "x": {
@@ -285,13 +285,13 @@
         "sourceLabel": "x.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-12-12T00:07:43.998Z",
+        "enrichedAt": "2026-12-13T22:33:52.727Z",
         "profileDescription": "🎙️ Host of @TheBitcoinNova | The Bitcoin Army Community Leader | Head of Community @Conduit_market 💜 Connecting energy, creating a brighter world ✨",
         "profileImage": "/profile-photos/stacing-sats-x.jpg",
-        "followersCount": 5870,
-        "followersCountRaw": "5,870 Followers",
-        "followingCount": 4699,
-        "followingCountRaw": "4,699 Following"
+        "followersCount": 5868,
+        "followersCountRaw": "5,868 Followers",
+        "followingCount": 4700,
+        "followingCountRaw": "4,700 Following"
       }
     },
     "nostr": {

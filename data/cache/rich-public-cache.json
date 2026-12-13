@@ -14,7 +14,7 @@
         "twitterImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "sourceLabel": "altairtech.io"
       },
-      "lastModified": "Sat, 12 Dec 2026 19:48:12 GMT"
+      "lastModified": "Sun, 13 Dec 2026 18:25:21 GMT"
     },
     "bitcoin-sovryn": {
       "linkId": "bitcoin-sovryn",
@@ -43,7 +43,7 @@
         "sourceLabel": "signup.cluborange.org",
         "profileImage": "https://cluborange.org/images/og/bitcoin-social-layer.jpg"
       },
-      "etag": "\"h1ckzuprpd1dd9\"",
+      "etag": "\"10bch4gc3av1dc9\"",
       "lastModified": "Tue, 06 Oct 2026 13:49:38 GMT"
     },
     "conduit": {
@@ -221,7 +221,7 @@
       "linkId": "the-bitcoin-nova-x",
       "sourceUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fthebitcoinnova&omit_script=true&hide_thread=true&dnt=true",
       "capturedAt": "2026-05-08T22:08:31.327Z",
-      "updatedAt": "2026-12-12T00:07:29.464Z",
+      "updatedAt": "2026-12-13T22:33:39.710Z",
       "metadata": {
         "title": "@TheBitcoinNova on X",
         "description": "Posts and updates from @TheBitcoinNova on X.",
@@ -229,12 +229,12 @@
         "image": "https://unavatar.io/x/TheBitcoinNova",
         "sourceLabel": "x.com",
         "profileImage": "https://unavatar.io/x/TheBitcoinNova",
-        "followersCount": 714,
-        "followersCountRaw": "714 Followers",
-        "followingCount": 688,
-        "followingCountRaw": "688 Following"
+        "followersCount": 713,
+        "followersCountRaw": "713 Followers",
+        "followingCount": 687,
+        "followingCountRaw": "687 Following"
       },
-      "lastModified": "Sat, 12 Dec 2026 22:51:34 GMT"
+      "lastModified": "Sun, 13 Dec 2026 22:28:30 GMT"
     },
     "the-bitcoin-way": {
       "linkId": "the-bitcoin-way",
@@ -249,13 +249,13 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com"
       },
-      "lastModified": "Sat, 12 Dec 2026 22:51:32 GMT"
+      "lastModified": "Sun, 13 Dec 2026 22:28:27 GMT"
     },
     "x": {
       "linkId": "x",
       "sourceUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fstacingsats&omit_script=true&hide_thread=true&dnt=true",
       "capturedAt": "2026-07-23T17:26:18.572Z",
-      "updatedAt": "2026-12-12T00:07:43.998Z",
+      "updatedAt": "2026-12-13T22:33:52.727Z",
       "metadata": {
         "title": "@StacingSats on X",
         "description": "Posts and updates from @StacingSats on X.",
@@ -263,12 +263,12 @@
         "image": "https://unavatar.io/x/StacingSats",
         "sourceLabel": "x.com",
         "profileImage": "https://unavatar.io/x/StacingSats",
-        "followersCount": 5870,
-        "followersCountRaw": "5,870 Followers",
-        "followingCount": 4699,
-        "followingCountRaw": "4,699 Following"
+        "followersCount": 5868,
+        "followersCountRaw": "5,868 Followers",
+        "followingCount": 4700,
+        "followingCountRaw": "4,700 Following"
       },
-      "lastModified": "Sat, 12 Dec 2026 22:51:34 GMT"
+      "lastModified": "Sun, 13 Dec 2026 22:28:30 GMT"
     },
     "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno": {
       "linkId": "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno",
