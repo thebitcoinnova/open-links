@@ -14,7 +14,7 @@
         "twitterImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "sourceLabel": "altairtech.io"
       },
-      "lastModified": "Wed, 16 Dec 2026 02:44:09 GMT"
+      "lastModified": "Wed, 16 Dec 2026 16:38:04 GMT"
     },
     "bitcoin-sovryn": {
       "linkId": "bitcoin-sovryn",
@@ -27,7 +27,7 @@
         "image": "https://bitcoinsovryn.com/cdn/shop/files/Logo_BitcoinSovryn_HeadBanner.png?v=1785658247&width=500",
         "sourceLabel": "bitcoinsovryn.com"
       },
-      "etag": "\"sfr:computation:v2:8420cf10c984d7de687ef63b1a4869720b496927f6a3d291dbaaa2da2ce7c8c9:7a323baf1b6b04c04d32f0c6c4d31af7\""
+      "etag": "\"sfr:computation:v2:bd82303239fd610b531979a6faf09e56fc152a3448d810e941e9ebee8da62393:ce027e7a4134135b4e417d96fc611d51\""
     },
     "club-orange": {
       "linkId": "club-orange",
@@ -43,7 +43,7 @@
         "sourceLabel": "signup.cluborange.org",
         "profileImage": "https://cluborange.org/images/og/bitcoin-social-layer.jpg"
       },
-      "etag": "\"h1ckzuprpd1dd9\"",
+      "etag": "\"10bch4gc3av1dc9\"",
       "lastModified": "Tue, 06 Oct 2026 13:49:38 GMT"
     },
     "conduit": {
@@ -122,7 +122,7 @@
       "linkId": "live-with-the-hive-podcast",
       "sourceUrl": "https://www.youtube.com/@hiveminded21/about",
       "capturedAt": "2026-12-07T04:52:46.606Z",
-      "updatedAt": "2026-12-12T22:51:34.814Z",
+      "updatedAt": "2026-12-16T17:42:45.949Z",
       "metadata": {
         "title": "Hive Minded",
         "description": "The Hive Minded is created and hosted by Staci Costopoulos, creator of The Bitcoin Nova.The Hive Minded is a Bitcoin hangout. Real conversations, reactions, ...",
@@ -131,8 +131,8 @@
         "twitterImage": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
         "sourceLabel": "youtube.com",
         "profileImage": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
-        "subscribersCount": 651,
-        "subscribersCountRaw": "651 subscribers"
+        "subscribersCount": 40600,
+        "subscribersCountRaw": "40.6K subscribers"
       }
     },
     "nostr": {
@@ -234,7 +234,7 @@
         "followingCount": 687,
         "followingCountRaw": "687 Following"
       },
-      "lastModified": "Wed, 16 Dec 2026 02:44:12 GMT"
+      "lastModified": "Wed, 16 Dec 2026 17:42:45 GMT"
     },
     "the-bitcoin-way": {
       "linkId": "the-bitcoin-way",
@@ -249,7 +249,7 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com"
       },
-      "lastModified": "Wed, 16 Dec 2026 02:44:09 GMT"
+      "lastModified": "Wed, 16 Dec 2026 17:42:42 GMT"
     },
     "x": {
       "linkId": "x",
@@ -268,7 +268,7 @@
         "followingCount": 4700,
         "followingCountRaw": "4,700 Following"
       },
-      "lastModified": "Wed, 16 Dec 2026 02:44:12 GMT"
+      "lastModified": "Wed, 16 Dec 2026 17:42:45 GMT"
     },
     "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno": {
       "linkId": "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno",
