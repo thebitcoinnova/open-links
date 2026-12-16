@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:12:21.029Z",
+  "updatedAt": "2026-12-16T02:59:42.310Z",
   "entries": [
     {
       "linkId": "conduit-open-bazaar-youtube",
@@ -24,7 +24,7 @@
       "csvPath": "history/followers/live-with-the-hive-podcast.csv",
       "latestAudienceCount": 653,
       "latestAudienceCountRaw": "653 subscribers",
-      "latestObservedAt": "2026-12-15T03:12:21.029Z"
+      "latestObservedAt": "2026-12-16T02:59:42.310Z"
     },
     {
       "linkId": "nostr",
@@ -48,7 +48,7 @@
       "csvPath": "history/followers/rumble.csv",
       "latestAudienceCount": 23,
       "latestAudienceCountRaw": "23 Followers",
-      "latestObservedAt": "2026-12-15T03:12:21.029Z"
+      "latestObservedAt": "2026-12-16T02:59:42.310Z"
     },
     {
       "linkId": "the-bitcoin-nova-x",
@@ -84,7 +84,7 @@
       "csvPath": "history/followers/youtube.csv",
       "latestAudienceCount": 40600,
       "latestAudienceCountRaw": "40.6K subscribers",
-      "latestObservedAt": "2026-12-15T03:12:21.029Z"
+      "latestObservedAt": "2026-12-16T02:59:42.310Z"
     }
   ]
 }
