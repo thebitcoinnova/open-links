@@ -267,4 +267,10 @@
 - [x] Reconcile upstream cache policy and tests, preserving fork content and domain coverage.
 - [x] Verify local checks and publish the upstream Playwright update with the merge.
 - [x] Verify Staci's public identity and diagnose nightly capture against the runner evidence.
-- [ ] Submit shared changes from upstream main and validate the fork on GitHub Actions.
+- [x] Submit shared changes from upstream main and validate the fork on GitHub Actions.
+
+### Completion Review
+
+- Merged upstream in `9ef984a` and applied the shared fixes in `fe979a3`. Shared cache rules and tests match upstream. The local overlay preserves fork domains. Upstream draft PRs 71, 72 and 73 passed required checks without fork-owned data.
+- Verified GitHub runs for upstream sync (50546451887), screenshots (50546453744), CI (50546453783), deployment (50546554102) and nightly history (50546554048). The nightly commit `720982d` recorded 673 Nostr followers and 651, 15 and 40,600 YouTube subscribers. Both production targets retained the custom card copy.
+- X presented verification pages for both accounts, so the nightly job skipped their history rows. Rumble returned HTTP 403 and used cached metadata. These warnings remain advisory.
