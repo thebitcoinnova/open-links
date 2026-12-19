@@ -64,15 +64,10 @@
         "profileDescription": "Hive Minded is Staci Costopoulos's Bitcoin roundtable and reaction channel, built around live hangs, sharp commentary, laughter, and group energy with people deep in the Bitcoin space. It extends The Bitcoin Nova ecosystem with raw conversation, community signal, and grassroots connection instead of polished talking points.",
         "profileImage": "/profile-photos/hive-minded-youtube.jpg",
         "sourceLabel": "youtube.com",
-        "subscribersCount": 653,
-        "subscribersCountRaw": "653 subscribers",
         "title": "The Hive Minded Podcast on YouTube"
       },
       "type": "rich",
-      "url": "https://www.youtube.com/@hiveminded21",
-      "enrichment": {
-        "enabled": false
-      }
+      "url": "https://www.youtube.com/@hiveminded21"
     },
     {
       "enabled": true,
@@ -270,9 +265,6 @@
     },
     {
       "enabled": true,
-      "enrichment": {
-        "enabled": false
-      },
       "group": "my-shows",
       "id": "conduit-open-bazaar-youtube",
       "label": "Conduit Open Bazaar on YouTube",
@@ -284,8 +276,6 @@
         "profileDescription": "Conduit Open Bazaar is an open conversation about building the future of commerce.",
         "profileImage": "/profile-photos/conduit-open-bazaar-youtube.jpg",
         "sourceLabel": "youtube.com",
-        "subscribersCount": 12,
-        "subscribersCountRaw": "12 subscribers",
         "title": "Conduit Open Bazaar on YouTube"
       },
       "type": "rich",

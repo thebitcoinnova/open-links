@@ -265,6 +265,6 @@
 ## task-restore-fork-actions | 2026-12-19 16:08 CST | Restore upstream sync, screenshots and audience history
 
 - [x] Reconcile upstream cache policy and tests, preserving fork content and domain coverage.
-- [ ] Verify local checks and publish the upstream Playwright update with the merge.
-- [ ] Verify Staci's public identity and diagnose nightly capture against the runner evidence.
+- [x] Verify local checks and publish the upstream Playwright update with the merge.
+- [x] Verify Staci's public identity and diagnose nightly capture against the runner evidence.
 - [ ] Submit shared changes from upstream main and validate the fork on GitHub Actions.

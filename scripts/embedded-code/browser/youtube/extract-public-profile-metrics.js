@@ -1,21 +1,19 @@
 (() => {
   const normalize = (value) => value.replace(/\s+/g, " ").trim();
-  const audiencePattern = /\b(?:\d[\d.,]*|\d+(?:\.\d+)?[KMBkmb])\s+subscribers?\b/i;
-  const metricTexts = [];
-  const seen = new Set();
-  const selectors = ["a", "button", "span", "div", "p", "li", "h1", "h2", "h3"];
+  const metadata = "yt-page-header-view-model yt-content-metadata-view-model";
+  const selectors = [
+    `${metadata} [aria-label]`,
+    metadata,
+    "ytd-c4-tabbed-header-renderer #subscriber-count",
+  ];
+  const metricTexts = new Set();
 
+  // Compact headers label subscriber and video counts only for accessibility.
   for (const node of document.querySelectorAll(selectors.join(","))) {
-    const text = normalize(node.textContent || "");
-    if (!text || text.length > 180 || !audiencePattern.test(text) || seen.has(text)) {
-      continue;
-    }
-
-    seen.add(text);
-    metricTexts.push(text);
-
-    if (metricTexts.length >= 24) {
-      break;
+    for (const value of [node.getAttribute("aria-label"), node.innerText]) {
+      if (value && /\bsubscribers?\b/i.test(value)) {
+        metricTexts.add(normalize(value));
+      }
     }
   }
 
@@ -23,6 +21,6 @@
     currentUrl: window.location.href,
     title: document.title,
     bodyText: normalize(document.body?.innerText || ""),
-    metricTexts,
+    metricTexts: [...metricTexts],
   };
 })();

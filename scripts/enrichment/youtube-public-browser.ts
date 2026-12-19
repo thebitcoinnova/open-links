@@ -28,10 +28,18 @@ export const detectYoutubePublicBrowserPlaceholderSignals = (
   snapshot: YoutubePublicProfileBrowserSnapshot,
 ): string[] => detectPublicAudiencePlaceholderSignals(snapshot, YOUTUBE_BROWSER_PLACEHOLDER_CHECKS);
 
+const normalizeSpokenUnits = (value: string): string =>
+  value
+    .replace(/\s+thousand\b/gi, "K")
+    .replace(/\s+million\b/gi, "M")
+    .replace(/\s+billion\b/gi, "B");
+
 export const parseYoutubePublicProfileMetrics = (
   snapshot: YoutubePublicProfileBrowserSnapshot,
-): YoutubePublicProfileMetrics =>
-  parsePublicAudienceMetrics({
-    snapshot,
-    placeholderChecks: YOUTUBE_BROWSER_PLACEHOLDER_CHECKS,
-  });
+): YoutubePublicProfileMetrics => ({
+  // Featured channels also display subscriber counts outside the profile header.
+  ...parsePublicAudienceMetrics({
+    snapshot: { metricTexts: snapshot.metricTexts?.map(normalizeSpokenUnits) },
+  }),
+  placeholderSignals: detectYoutubePublicBrowserPlaceholderSignals(snapshot),
+});

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:13:03.255Z",
+  "generatedAt": "2026-12-19T22:12:14.336Z",
   "links": {
     "home-bitcoin-black-sheep": {
       "metadata": {
@@ -8,23 +8,26 @@
         "image": "https://bitcoinblacksheep.com/wp-content/uploads/2025/11/cropped-AC96E2A4-4B9B-4F6C-BF19-36A11B3782D3.png",
         "sourceLabel": "bitcoinblacksheep.com",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-04-01T09:40:23.555Z"
+        "enrichmentReason": "metadata_complete",
+        "enrichedAt": "2026-12-19T22:12:14.336Z"
       }
     },
     "live-with-the-hive-podcast": {
       "metadata": {
-        "title": "The Hive Minded Podcast on YouTube",
-        "description": "Hive Minded is Staci Costopoulos's Bitcoin roundtable and reaction channel, built around live hangs, sharp commentary, laughter, and group energy with people deep in the Bitcoin space. It extends The Bitcoin Nova ecosystem with raw conversation, community signal, and grassroots connection instead of polished talking points.",
+        "title": "Hive Minded",
+        "description": "The Hive Minded is created and hosted by Staci Costopoulos, creator of The Bitcoin Nova.The Hive Minded is a Bitcoin hangout. Real conversations, reactions, ...",
         "image": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
+        "ogImage": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
+        "twitterImage": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
         "handle": "hiveminded21",
-        "enrichmentStatus": "skipped",
-        "enrichmentReason": "enrichment_disabled",
-        "enrichedAt": "2026-12-07T05:16:36.593Z",
+        "sourceLabel": "youtube.com",
+        "enrichmentStatus": "fetched",
+        "enrichmentReason": "metadata_complete",
+        "enrichedAt": "2026-12-19T22:12:14.336Z",
         "profileDescription": "Hive Minded is Staci Costopoulos's Bitcoin roundtable and reaction channel, built around live hangs, sharp commentary, laughter, and group energy with people deep in the Bitcoin space. It extends The Bitcoin Nova ecosystem with raw conversation, community signal, and grassroots connection instead of polished talking points.",
         "profileImage": "/profile-photos/hive-minded-youtube.jpg",
-        "subscribersCount": 653,
-        "subscribersCountRaw": "653 subscribers"
+        "subscribersCount": 651,
+        "subscribersCountRaw": "651 subscribers"
       }
     },
     "fountain": {
@@ -102,8 +105,8 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-04-07T10:37:09.694Z"
+        "enrichmentReason": "metadata_complete",
+        "enrichedAt": "2026-12-19T22:12:14.336Z"
       }
     },
     "altair-tech": {
@@ -115,8 +118,8 @@
         "twitterImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "sourceLabel": "altairtech.io",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-12-07T04:31:32.991Z"
+        "enrichmentReason": "metadata_complete",
+        "enrichedAt": "2026-12-19T22:12:14.336Z"
       },
       "referral": {
         "kind": "affiliate",
@@ -213,15 +216,15 @@
       "metadata": {
         "title": "The Bitcoin Nova Podcast",
         "description": "Staci drives Bitcoin education through raw, human centered conversation. Known for translating real world moments into clear, relatable insights on Bitcoin adoption and self custody, she brings clarity without jargon or fear. As host of The Bitcoin Nova Podcast, Staci delivers thoughtful, unfiltered interviews focused on Bitcoin, energy, sovereignty, and the future of money. Her work emphasizes honest dialogue, community engagement, and practical understanding over noise. Staci is also active in grassroots Bitcoin advocacy and regularly supports community discussions and educational spaces.",
-        "image": "https://1a-1791.com/video/z8/M/0/K/D/M0KDa.caa-TheBitcoinNova-szrx8e.jpeg",
-        "ogImage": "https://1a-1791.com/video/z8/M/0/K/D/M0KDa.caa-TheBitcoinNova-szrx8e.jpeg",
+        "image": "https://hugh.cdn.rumble.cloud/video/z8/M/0/K/D/M0KDa.caa-TheBitcoinNova-szrx8e.jpeg",
+        "ogImage": "https://hugh.cdn.rumble.cloud/video/z8/M/0/K/D/M0KDa.caa-TheBitcoinNova-szrx8e.jpeg",
         "handle": "c-7752998",
         "sourceLabel": "rumble.com",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-04-01T09:40:23.555Z",
+        "enrichmentReason": "metadata_complete",
+        "enrichedAt": "2026-12-19T22:12:14.336Z",
         "profileDescription": "Staci drives Bitcoin education through raw, human centered conversation. Known for translating real world moments into clear, relatable insights on Bitcoin adoption and self custody, she brings clarity without jargon or fear. As host of The Bitcoin Nova Podcast, Staci delivers thoughtful, unfiltered interviews focused on Bitcoin, energy, sovereignty, and the future of money. Her work emphasizes honest dialogue, community engagement, and practical understanding over noise. Staci is also active in grassroots Bitcoin advocacy and regularly supports community discussions and educational spaces.",
-        "profileImage": "https://1a-1791.com/video/z8/M/0/K/D/M0KDa.baa.1-TheBitcoinNova-t8kb1o.jpeg",
+        "profileImage": "https://hugh.cdn.rumble.cloud/video/z8/M/0/K/D/M0KDa.baa.1-TheBitcoinNova-t8kb1o.jpeg",
         "followersCount": 23,
         "followersCountRaw": "23 Followers"
       }
@@ -245,17 +248,20 @@
     },
     "conduit-open-bazaar-youtube": {
       "metadata": {
-        "title": "Conduit Open Bazaar on YouTube",
-        "description": "Conduit Open Bazaar is an open conversation about building the future of commerce.",
+        "title": "Conduit Market",
+        "description": "Conduit Open Bazaar is an open conversation about building the future of commerce.Join Eric and Staci as they explore what we're building at Conduit, share b...",
         "image": "https://yt3.googleusercontent.com/VkF7NoDHsDrdfdUY87a7bEdT2XHT6s0Qd8yjh8LTa1KwzSnUd9aGJe2Od2dgn3HIMUkXgZUYB1k=s900-c-k-c0x00ffffff-no-rj",
+        "ogImage": "https://yt3.googleusercontent.com/VkF7NoDHsDrdfdUY87a7bEdT2XHT6s0Qd8yjh8LTa1KwzSnUd9aGJe2Od2dgn3HIMUkXgZUYB1k=s900-c-k-c0x00ffffff-no-rj",
+        "twitterImage": "https://yt3.googleusercontent.com/VkF7NoDHsDrdfdUY87a7bEdT2XHT6s0Qd8yjh8LTa1KwzSnUd9aGJe2Od2dgn3HIMUkXgZUYB1k=s900-c-k-c0x00ffffff-no-rj",
         "handle": "conduitmarket",
-        "enrichmentStatus": "skipped",
-        "enrichmentReason": "enrichment_disabled",
-        "enrichedAt": "2026-12-07T05:16:36.593Z",
+        "sourceLabel": "youtube.com",
+        "enrichmentStatus": "fetched",
+        "enrichmentReason": "metadata_complete",
+        "enrichedAt": "2026-12-19T22:12:14.336Z",
         "profileDescription": "Conduit Open Bazaar is an open conversation about building the future of commerce.",
         "profileImage": "/profile-photos/conduit-open-bazaar-youtube.jpg",
-        "subscribersCount": 12,
-        "subscribersCountRaw": "12 subscribers"
+        "subscribersCount": 15,
+        "subscribersCountRaw": "15 subscribers"
       }
     },
     "the-bitcoin-nova-x": {
