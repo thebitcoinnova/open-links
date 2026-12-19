@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:12:14.336Z",
+  "generatedAt": "2026-12-19T22:25:57.657Z",
   "links": {
     "home-bitcoin-black-sheep": {
       "metadata": {
@@ -8,8 +8,8 @@
         "image": "https://bitcoinblacksheep.com/wp-content/uploads/2025/11/cropped-AC96E2A4-4B9B-4F6C-BF19-36A11B3782D3.png",
         "sourceLabel": "bitcoinblacksheep.com",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-19T22:12:14.336Z"
+        "enrichmentReason": "public_cache",
+        "enrichedAt": "2026-04-01T09:40:23.555Z"
       }
     },
     "live-with-the-hive-podcast": {
@@ -105,8 +105,8 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-19T22:12:14.336Z"
+        "enrichmentReason": "public_cache",
+        "enrichedAt": "2026-04-07T10:37:09.694Z"
       }
     },
     "altair-tech": {
@@ -216,15 +216,15 @@
       "metadata": {
         "title": "The Bitcoin Nova Podcast",
         "description": "Staci drives Bitcoin education through raw, human centered conversation. Known for translating real world moments into clear, relatable insights on Bitcoin adoption and self custody, she brings clarity without jargon or fear. As host of The Bitcoin Nova Podcast, Staci delivers thoughtful, unfiltered interviews focused on Bitcoin, energy, sovereignty, and the future of money. Her work emphasizes honest dialogue, community engagement, and practical understanding over noise. Staci is also active in grassroots Bitcoin advocacy and regularly supports community discussions and educational spaces.",
-        "image": "https://hugh.cdn.rumble.cloud/video/z8/M/0/K/D/M0KDa.caa-TheBitcoinNova-szrx8e.jpeg",
-        "ogImage": "https://hugh.cdn.rumble.cloud/video/z8/M/0/K/D/M0KDa.caa-TheBitcoinNova-szrx8e.jpeg",
+        "image": "https://1a-1791.com/video/z8/M/0/K/D/M0KDa.caa-TheBitcoinNova-szrx8e.jpeg",
+        "ogImage": "https://1a-1791.com/video/z8/M/0/K/D/M0KDa.caa-TheBitcoinNova-szrx8e.jpeg",
         "handle": "c-7752998",
         "sourceLabel": "rumble.com",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-19T22:12:14.336Z",
+        "enrichmentReason": "public_cache",
+        "enrichedAt": "2026-04-01T09:40:23.555Z",
         "profileDescription": "Staci drives Bitcoin education through raw, human centered conversation. Known for translating real world moments into clear, relatable insights on Bitcoin adoption and self custody, she brings clarity without jargon or fear. As host of The Bitcoin Nova Podcast, Staci delivers thoughtful, unfiltered interviews focused on Bitcoin, energy, sovereignty, and the future of money. Her work emphasizes honest dialogue, community engagement, and practical understanding over noise. Staci is also active in grassroots Bitcoin advocacy and regularly supports community discussions and educational spaces.",
-        "profileImage": "https://hugh.cdn.rumble.cloud/video/z8/M/0/K/D/M0KDa.baa.1-TheBitcoinNova-t8kb1o.jpeg",
+        "profileImage": "https://1a-1791.com/video/z8/M/0/K/D/M0KDa.baa.1-TheBitcoinNova-t8kb1o.jpeg",
         "followersCount": 23,
         "followersCountRaw": "23 Followers"
       }
@@ -240,10 +240,10 @@
         "sourceLabel": "youtube.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-08T19:13:46.307Z",
+        "enrichedAt": "2026-12-19T22:15:09.805Z",
         "profileImage": "https://yt3.googleusercontent.com/jn0rIj9kpHfpJ_knu17YJE4p_1fbneD-YJZnQiFhenzPQiRbeJ6fGtNl9Lvl5m5_y6uX9S7Q=s900-c-k-c0x00ffffff-no-rj",
         "subscribersCount": 40600,
-        "subscribersCountRaw": "40.6K subscribers"
+        "subscribersCountRaw": "40.6k subscribers"
       }
     },
     "conduit-open-bazaar-youtube": {

@@ -14,7 +14,7 @@
         "twitterImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "sourceLabel": "altairtech.io"
       },
-      "lastModified": "Sat, 19 Dec 2026 10:12:46 GMT"
+      "lastModified": "Sat, 19 Dec 2026 22:07:15 GMT"
     },
     "bitcoin-sovryn": {
       "linkId": "bitcoin-sovryn",
@@ -27,7 +27,7 @@
         "image": "https://bitcoinsovryn.com/cdn/shop/files/Logo_BitcoinSovryn_HeadBanner.png?v=1785658247&width=500",
         "sourceLabel": "bitcoinsovryn.com"
       },
-      "etag": "\"sfr:computation:v2:1c12f06368cb83902950d821b35b033949bdc0b42d4d9755b6dc94b84e072547:46cbde7ebeb169adc7901b363718702c\""
+      "etag": "\"sfr:computation:v2:1c12f06368cb83902950d821b35b033949bdc0b42d4d9755b6dc94b84e072547:702fb4e277317f5d4577a8ad5549e8f3\""
     },
     "club-orange": {
       "linkId": "club-orange",
@@ -43,7 +43,7 @@
         "sourceLabel": "signup.cluborange.org",
         "profileImage": "https://cluborange.org/images/og/bitcoin-social-layer.jpg"
       },
-      "etag": "\"6pe50mcl8j1dnb\"",
+      "etag": "\"axivvip6ej1dl4\"",
       "lastModified": "Tue, 06 Oct 2026 13:49:38 GMT"
     },
     "conduit": {
@@ -139,7 +139,7 @@
       "linkId": "nostr",
       "sourceUrl": "https://primal.net/p/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr",
       "capturedAt": "2026-12-07T05:16:00.000Z",
-      "updatedAt": "2026-12-10T23:51:29.178Z",
+      "updatedAt": "2026-12-19T22:25:41.921Z",
       "metadata": {
         "title": "Staci",
         "description": "NIP-05 staci@conduit.market",
@@ -148,10 +148,10 @@
         "handle": "staci",
         "sourceLabel": "primal.net",
         "profileImage": "/profile-photos/staci-nostr.jpg",
-        "followersCount": 668,
-        "followersCountRaw": "668 followers",
-        "followingCount": 1408,
-        "followingCountRaw": "1,408 following"
+        "followersCount": 673,
+        "followersCountRaw": "673 followers",
+        "followingCount": 1429,
+        "followingCountRaw": "1,429 following"
       }
     },
     "rumble": {
@@ -234,7 +234,7 @@
         "followingCount": 687,
         "followingCountRaw": "687 Following"
       },
-      "lastModified": "Sat, 19 Dec 2026 12:53:35 GMT"
+      "lastModified": "Sat, 19 Dec 2026 22:15:33 GMT"
     },
     "the-bitcoin-way": {
       "linkId": "the-bitcoin-way",
@@ -249,7 +249,7 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com"
       },
-      "lastModified": "Sat, 19 Dec 2026 04:23:29 GMT"
+      "lastModified": "Sat, 19 Dec 2026 22:15:30 GMT"
     },
     "x": {
       "linkId": "x",
@@ -268,7 +268,7 @@
         "followingCount": 4700,
         "followingCountRaw": "4,700 Following"
       },
-      "lastModified": "Sat, 19 Dec 2026 12:53:35 GMT"
+      "lastModified": "Sat, 19 Dec 2026 22:15:33 GMT"
     },
     "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno": {
       "linkId": "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno",
@@ -288,7 +288,7 @@
       "linkId": "youtube",
       "sourceUrl": "https://www.youtube.com/@TheBitcoinNova/about",
       "capturedAt": "2026-12-07T04:31:32.991Z",
-      "updatedAt": "2026-12-08T19:13:46.307Z",
+      "updatedAt": "2026-12-19T22:15:49.031Z",
       "metadata": {
         "title": "The Bitcoin Nova Podcast",
         "description": "Welcome to The Bitcoin Nova! I’m Staci. If you’re curious about a future where you have more ownership over your money, your identity, and your business, joi...",
