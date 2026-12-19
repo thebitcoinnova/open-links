@@ -86,22 +86,25 @@ test("keeps exact-match domains scoped when subdomains are not allowed", () => {
   assert.equal(subdomainMiss, null);
 });
 
-test("the checked-in registry covers fourthwall content image hosts", () => {
-  // Arrange
-  const registry = loadRemoteCachePolicyRegistry();
+for (const host of ["cluborange.org", "www.cluborange.org"]) {
+  test(`shared policy covers Club Orange content images on ${host}`, () => {
+    // Arrange
+    const registry = loadRemoteCachePolicyRegistry({
+      maybeLocalPolicyPath: path.join(os.tmpdir(), "openlinks-no-local-policy.json"),
+    });
 
-  // Act
-  const match = resolveRemoteCachePolicyRule({
-    registry,
-    pipeline: "content_images",
-    url: "https://imgproxy.fourthwall.dev/example.png",
+    // Act
+    const maybeMatch = resolveRemoteCachePolicyRule({
+      registry,
+      pipeline: "content_images",
+      url: `https://${host}/images/og/bitcoin-social-layer.jpg`,
+    });
+
+    // Assert
+    assert.equal(maybeMatch?.matchedDomain, "cluborange.org");
+    assert.equal(maybeMatch?.rule.checkMode, "head_then_get");
   });
-
-  // Assert
-  assert.equal(match?.matchedDomain, "fourthwall.dev");
-  assert.equal(match?.host, "imgproxy.fourthwall.dev");
-  assert.equal(match?.rule.checkMode, "head_then_get");
-});
+}
 
 test("loads the shared remote cache policy when no local overlay exists", () => {
   withTempPolicyFiles(({ localPolicyPath, policyPath }) => {

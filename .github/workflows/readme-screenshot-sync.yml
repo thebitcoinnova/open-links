@@ -55,7 +55,7 @@ jobs:
         run: bun run build
 
       - name: Install Playwright Chromium
-        run: npx --yes playwright@1.52.0 install --with-deps chromium
+        run: bunx --no-install playwright install --with-deps chromium
 
       - name: Start preview server
         id: preview
@@ -131,7 +131,7 @@ jobs:
         run: bun run build
 
       - name: Install Playwright Chromium
-        run: npx --yes playwright@1.52.0 install --with-deps chromium
+        run: bunx --no-install playwright install --with-deps chromium
 
       - name: Start preview server
         id: preview

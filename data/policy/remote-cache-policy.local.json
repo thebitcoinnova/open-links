@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/remote-cache-policy.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-07T04:34:00Z",
+  "updatedAt": "2026-12-19T22:08:12Z",
   "rules": [
     {
       "id": "fork-conduit-market",
@@ -13,13 +13,22 @@
       "docs": ["docs/data-model.md", "docs/openclaw-update-crud.md"]
     },
     {
-      "id": "fork-cluborange-images",
-      "pipelines": ["content_images"],
-      "domains": ["cluborange.org"],
+      "id": "content-image-head-eligible",
+      "pipelines": ["content_images", "profile_avatar"],
+      "domains": ["altairtech.io", "bitcoinsovryn.com", "fourthwall.dev", "fountain.fm"],
+      "matchSubdomains": true,
+      "checkMode": "head_then_get",
+      "summary": "Extend shared content-image-head-eligible coverage for this fork.",
+      "docs": ["docs/data-model.md", "docs/openclaw-update-crud.md", "docs/quickstart.md"]
+    },
+    {
+      "id": "public-rich-metadata-conditional-get",
+      "pipelines": ["public_rich_metadata"],
+      "domains": ["altairtech.io", "bitcoinsovryn.com", "fountain.fm", "thebitcoinway.com"],
       "matchSubdomains": true,
       "checkMode": "conditional_get",
-      "summary": "Fork-only image coverage for Club Orange artwork hosted on cluborange.org.",
-      "docs": ["docs/data-model.md", "docs/openclaw-update-crud.md"]
+      "summary": "Extend shared public-rich-metadata-conditional-get coverage for this fork.",
+      "docs": ["docs/data-model.md", "docs/openclaw-update-crud.md", "docs/quickstart.md"]
     }
   ]
 }
