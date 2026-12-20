@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:12:38.410Z",
+  "generatedAt": "2026-12-20T13:07:21.868Z",
   "bySlot": {
     "link:home-bitcoin-black-sheep:image": {
       "resolvedPath": "cache/content-images/e007ce6478a3900b23f50162201776df07642ca6abb639b4b5db44048cb39ffb.png",
@@ -62,22 +62,22 @@
       "bytes": 183392
     },
     "link:the-bitcoin-adviser-the-bitcoin-nova:image": {
-      "resolvedPath": "cache/content-images/125a0c0a1e84bcf40a5597c3b10fa89a47d5f6bcf87a6afc704ebbda7bb36558.png",
-      "updatedAt": "2026-12-07T04:36:08.881Z",
+      "resolvedPath": "cache/content-images/7b74b51c21cb4532b77af726ff8bbb627fb66566e404f245f2f9273011ca350f.png",
+      "updatedAt": "2026-12-20T13:07:15.711Z",
       "contentType": "image/png",
-      "bytes": 94442
+      "bytes": 103755
     },
     "link:the-bitcoin-adviser-the-bitcoin-nova:ogImage": {
-      "resolvedPath": "cache/content-images/125a0c0a1e84bcf40a5597c3b10fa89a47d5f6bcf87a6afc704ebbda7bb36558.png",
-      "updatedAt": "2026-12-07T04:36:08.907Z",
+      "resolvedPath": "cache/content-images/7b74b51c21cb4532b77af726ff8bbb627fb66566e404f245f2f9273011ca350f.png",
+      "updatedAt": "2026-12-20T13:07:18.519Z",
       "contentType": "image/png",
-      "bytes": 94442
+      "bytes": 103755
     },
     "link:the-bitcoin-adviser-the-bitcoin-nova:twitterImage": {
-      "resolvedPath": "cache/content-images/125a0c0a1e84bcf40a5597c3b10fa89a47d5f6bcf87a6afc704ebbda7bb36558.png",
-      "updatedAt": "2026-12-07T04:36:08.917Z",
+      "resolvedPath": "cache/content-images/7b74b51c21cb4532b77af726ff8bbb627fb66566e404f245f2f9273011ca350f.png",
+      "updatedAt": "2026-12-20T13:07:18.531Z",
       "contentType": "image/png",
-      "bytes": 94442
+      "bytes": 103755
     },
     "link:home-microseed:image": {
       "resolvedPath": "cache/content-images/481d4fb1a2bcd6dbce9991f9a6c42c0b384fe34b3fbb09f200fadc30e494797f.jpg",
