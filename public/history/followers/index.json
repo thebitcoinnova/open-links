@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T13:07:22.380Z",
+  "updatedAt": "2026-12-21T16:31:13.396Z",
   "entries": [
     {
       "linkId": "conduit-open-bazaar-youtube",
@@ -10,9 +10,9 @@
       "canonicalUrl": "https://www.youtube.com/@ConduitMarket",
       "audienceKind": "subscribers",
       "csvPath": "history/followers/conduit-open-bazaar-youtube.csv",
-      "latestAudienceCount": 15,
-      "latestAudienceCountRaw": "15 subscribers",
-      "latestObservedAt": "2026-12-20T13:07:22.380Z"
+      "latestAudienceCount": 18,
+      "latestAudienceCountRaw": "18 subscribers",
+      "latestObservedAt": "2026-12-21T16:31:13.396Z"
     },
     {
       "linkId": "live-with-the-hive-podcast",
@@ -24,7 +24,7 @@
       "csvPath": "history/followers/live-with-the-hive-podcast.csv",
       "latestAudienceCount": 651,
       "latestAudienceCountRaw": "651 subscribers",
-      "latestObservedAt": "2026-12-20T13:07:22.380Z"
+      "latestObservedAt": "2026-12-21T16:31:13.396Z"
     },
     {
       "linkId": "nostr",
@@ -34,9 +34,9 @@
       "canonicalUrl": "https://primal.net/p/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr",
       "audienceKind": "followers",
       "csvPath": "history/followers/nostr.csv",
-      "latestAudienceCount": 674,
-      "latestAudienceCountRaw": "674 followers",
-      "latestObservedAt": "2026-12-20T13:07:22.380Z"
+      "latestAudienceCount": 675,
+      "latestAudienceCountRaw": "675 followers",
+      "latestObservedAt": "2026-12-21T16:31:13.396Z"
     },
     {
       "linkId": "rumble",
@@ -48,7 +48,7 @@
       "csvPath": "history/followers/rumble.csv",
       "latestAudienceCount": 23,
       "latestAudienceCountRaw": "23 Followers",
-      "latestObservedAt": "2026-12-20T13:07:22.380Z"
+      "latestObservedAt": "2026-12-21T16:31:13.396Z"
     },
     {
       "linkId": "the-bitcoin-nova-x",
@@ -58,9 +58,9 @@
       "canonicalUrl": "https://x.com/TheBitcoinNova",
       "audienceKind": "followers",
       "csvPath": "history/followers/the-bitcoin-nova-x.csv",
-      "latestAudienceCount": 713,
-      "latestAudienceCountRaw": "713 Followers",
-      "latestObservedAt": "2026-12-13T22:34:45.635Z"
+      "latestAudienceCount": 715,
+      "latestAudienceCountRaw": "715 Followers",
+      "latestObservedAt": "2026-12-21T16:31:13.396Z"
     },
     {
       "linkId": "x",
@@ -70,9 +70,9 @@
       "canonicalUrl": "https://x.com/StacingSats",
       "audienceKind": "followers",
       "csvPath": "history/followers/x.csv",
-      "latestAudienceCount": 5885,
-      "latestAudienceCountRaw": "5,885 Followers",
-      "latestObservedAt": "2026-12-20T13:07:22.380Z"
+      "latestAudienceCount": 5890,
+      "latestAudienceCountRaw": "5,890 Followers",
+      "latestObservedAt": "2026-12-21T16:31:13.396Z"
     },
     {
       "linkId": "youtube",
@@ -84,7 +84,7 @@
       "csvPath": "history/followers/youtube.csv",
       "latestAudienceCount": 40600,
       "latestAudienceCountRaw": "40.6K subscribers",
-      "latestObservedAt": "2026-12-20T13:07:22.380Z"
+      "latestObservedAt": "2026-12-21T16:31:13.396Z"
     }
   ]
 }
