@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T16:31:13.396Z",
+  "updatedAt": "2026-12-22T14:55:17.353Z",
   "entries": [
     {
       "linkId": "conduit-open-bazaar-youtube",
@@ -12,7 +12,7 @@
       "csvPath": "history/followers/conduit-open-bazaar-youtube.csv",
       "latestAudienceCount": 18,
       "latestAudienceCountRaw": "18 subscribers",
-      "latestObservedAt": "2026-12-21T16:31:13.396Z"
+      "latestObservedAt": "2026-12-22T14:55:17.353Z"
     },
     {
       "linkId": "live-with-the-hive-podcast",
@@ -22,9 +22,9 @@
       "canonicalUrl": "https://www.youtube.com/@hiveminded21",
       "audienceKind": "subscribers",
       "csvPath": "history/followers/live-with-the-hive-podcast.csv",
-      "latestAudienceCount": 651,
-      "latestAudienceCountRaw": "651 subscribers",
-      "latestObservedAt": "2026-12-21T16:31:13.396Z"
+      "latestAudienceCount": 650,
+      "latestAudienceCountRaw": "650 subscribers",
+      "latestObservedAt": "2026-12-22T14:55:17.353Z"
     },
     {
       "linkId": "nostr",
@@ -34,9 +34,9 @@
       "canonicalUrl": "https://primal.net/p/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr",
       "audienceKind": "followers",
       "csvPath": "history/followers/nostr.csv",
-      "latestAudienceCount": 675,
-      "latestAudienceCountRaw": "675 followers",
-      "latestObservedAt": "2026-12-21T16:31:13.396Z"
+      "latestAudienceCount": 676,
+      "latestAudienceCountRaw": "676 followers",
+      "latestObservedAt": "2026-12-22T14:55:17.353Z"
     },
     {
       "linkId": "rumble",
@@ -48,7 +48,7 @@
       "csvPath": "history/followers/rumble.csv",
       "latestAudienceCount": 23,
       "latestAudienceCountRaw": "23 Followers",
-      "latestObservedAt": "2026-12-21T16:31:13.396Z"
+      "latestObservedAt": "2026-12-22T14:55:17.353Z"
     },
     {
       "linkId": "the-bitcoin-nova-x",
@@ -84,7 +84,7 @@
       "csvPath": "history/followers/youtube.csv",
       "latestAudienceCount": 40600,
       "latestAudienceCountRaw": "40.6K subscribers",
-      "latestObservedAt": "2026-12-21T16:31:13.396Z"
+      "latestObservedAt": "2026-12-22T14:55:17.353Z"
     }
   ]
 }

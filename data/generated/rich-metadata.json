@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:30:49.584Z",
+  "generatedAt": "2026-12-22T14:54:49.223Z",
   "links": {
     "home-bitcoin-black-sheep": {
       "metadata": {
@@ -23,11 +23,11 @@
         "sourceLabel": "youtube.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-19T22:12:14.336Z",
+        "enrichedAt": "2026-12-22T14:43:55.741Z",
         "profileDescription": "Hive Minded is Staci Costopoulos's Bitcoin roundtable and reaction channel, built around live hangs, sharp commentary, laughter, and group energy with people deep in the Bitcoin space. It extends The Bitcoin Nova ecosystem with raw conversation, community signal, and grassroots connection instead of polished talking points.",
         "profileImage": "/profile-photos/hive-minded-youtube.jpg",
-        "subscribersCount": 651,
-        "subscribersCountRaw": "651 subscribers"
+        "subscribersCount": 650,
+        "subscribersCountRaw": "650 subscribers"
       }
     },
     "fountain": {
@@ -118,8 +118,8 @@
         "twitterImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "sourceLabel": "altairtech.io",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "metadata_regression",
-        "enrichedAt": "2026-12-21T16:30:49.584Z"
+        "enrichmentReason": "metadata_complete",
+        "enrichedAt": "2026-12-22T14:43:55.741Z"
       },
       "referral": {
         "kind": "affiliate",
