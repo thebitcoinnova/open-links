@@ -14,7 +14,7 @@
         "twitterImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "sourceLabel": "altairtech.io"
       },
-      "lastModified": "Wed, 23 Dec 2026 13:32:45 GMT"
+      "lastModified": "Thu, 24 Dec 2026 14:08:45 GMT"
     },
     "bitcoin-sovryn": {
       "linkId": "bitcoin-sovryn",
@@ -27,7 +27,7 @@
         "image": "https://bitcoinsovryn.com/cdn/shop/files/Logo_BitcoinSovryn_HeadBanner.png?v=1785658247&width=500",
         "sourceLabel": "bitcoinsovryn.com"
       },
-      "etag": "\"sfr:computation:v2:25e9cd0800439913d2311e42cad35ff7c66c4dc7aca87a15f2b59b789473d5c0:ece14ed3a935fb394c76c0ef71b512a5\""
+      "etag": "\"sfr:computation:v2:48cb6389b7c96ea795718fbfd7c096727c5e44775632ba0fc64a1c602c8acd52:81b2ba8b0eeded57959110c5dbdb3e3a\""
     },
     "club-orange": {
       "linkId": "club-orange",
@@ -43,7 +43,7 @@
         "sourceLabel": "signup.cluborange.org",
         "profileImage": "https://cluborange.org/images/og/bitcoin-social-layer.jpg"
       },
-      "etag": "\"4hrf2mn4k11drf\"",
+      "etag": "\"qoyv4mkwq71dq8\"",
       "lastModified": "Tue, 06 Oct 2026 13:49:38 GMT"
     },
     "conduit": {
@@ -122,7 +122,7 @@
       "linkId": "live-with-the-hive-podcast",
       "sourceUrl": "https://www.youtube.com/@hiveminded21/about",
       "capturedAt": "2026-12-07T04:52:46.606Z",
-      "updatedAt": "2026-12-22T14:43:55.741Z",
+      "updatedAt": "2026-12-24T14:33:07.199Z",
       "metadata": {
         "title": "Hive Minded",
         "description": "The Hive Minded is created and hosted by Staci Costopoulos, creator of The Bitcoin Nova.The Hive Minded is a Bitcoin hangout. Real conversations, reactions, ...",
@@ -131,15 +131,15 @@
         "twitterImage": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
         "sourceLabel": "youtube.com",
         "profileImage": "https://yt3.googleusercontent.com/j0RsvEB0wi-oZnnxTxjBn8MX-FaJ6XpnIccXIoeNHcKd4035mBPk2XAZI4eIsfIgLvqJ_vrlaA=s900-c-k-c0x00ffffff-no-rj",
-        "subscribersCount": 650,
-        "subscribersCountRaw": "650 subscribers"
+        "subscribersCount": 649,
+        "subscribersCountRaw": "649 subscribers"
       }
     },
     "nostr": {
       "linkId": "nostr",
       "sourceUrl": "https://primal.net/p/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr",
       "capturedAt": "2026-12-07T05:16:00.000Z",
-      "updatedAt": "2026-12-23T14:43:29.391Z",
+      "updatedAt": "2026-12-24T14:43:41.972Z",
       "metadata": {
         "title": "Staci",
         "description": "NIP-05 staci@conduit.market",
@@ -148,10 +148,10 @@
         "handle": "staci",
         "sourceLabel": "primal.net",
         "profileImage": "/profile-photos/staci-nostr.jpg",
-        "followersCount": 679,
-        "followersCountRaw": "679 followers",
-        "followingCount": 1447,
-        "followingCountRaw": "1,447 following"
+        "followersCount": 680,
+        "followersCountRaw": "680 followers",
+        "followingCount": 1448,
+        "followingCountRaw": "1,448 following"
       }
     },
     "rumble": {
@@ -234,7 +234,7 @@
         "followingCount": 688,
         "followingCountRaw": "688 Following"
       },
-      "lastModified": "Wed, 23 Dec 2026 14:33:24 GMT"
+      "lastModified": "Thu, 24 Dec 2026 14:33:28 GMT"
     },
     "the-bitcoin-way": {
       "linkId": "the-bitcoin-way",
@@ -249,7 +249,7 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com"
       },
-      "lastModified": "Sat, 19 Dec 2026 02:59:46 GMT"
+      "lastModified": "Thu, 24 Dec 2026 03:50:36 GMT"
     },
     "x": {
       "linkId": "x",
@@ -268,7 +268,7 @@
         "followingCount": 4717,
         "followingCountRaw": "4,717 Following"
       },
-      "lastModified": "Wed, 23 Dec 2026 14:33:24 GMT"
+      "lastModified": "Thu, 24 Dec 2026 14:33:28 GMT"
     },
     "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno": {
       "linkId": "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno",
