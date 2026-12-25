@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:07:21.868Z",
+  "generatedAt": "2026-12-25T14:37:51.955Z",
   "bySlot": {
     "link:home-bitcoin-black-sheep:image": {
       "resolvedPath": "cache/content-images/e007ce6478a3900b23f50162201776df07642ca6abb639b4b5db44048cb39ffb.png",
@@ -200,28 +200,28 @@
       "bytes": 73958
     },
     "link:youtube:image": {
-      "resolvedPath": "cache/content-images/01eccf71610f488364ffdfb919b2fbe6c22192b86b1ec8b27d26c40e9cf7223a.jpg",
-      "updatedAt": "2026-12-08T19:29:31.908Z",
+      "resolvedPath": "cache/content-images/603efdfb04781457ab8036bb888a0918cb01c44da3758fba1e031ded6e0b9f0b.jpg",
+      "updatedAt": "2026-12-25T14:37:50.149Z",
       "contentType": "image/jpeg",
-      "bytes": 115592
+      "bytes": 91523
     },
     "link:youtube:profileImage": {
-      "resolvedPath": "cache/content-images/01eccf71610f488364ffdfb919b2fbe6c22192b86b1ec8b27d26c40e9cf7223a.jpg",
-      "updatedAt": "2026-12-08T19:29:32.002Z",
+      "resolvedPath": "cache/content-images/603efdfb04781457ab8036bb888a0918cb01c44da3758fba1e031ded6e0b9f0b.jpg",
+      "updatedAt": "2026-12-25T14:37:50.356Z",
       "contentType": "image/jpeg",
-      "bytes": 115592
+      "bytes": 91523
     },
     "link:youtube:ogImage": {
-      "resolvedPath": "cache/content-images/01eccf71610f488364ffdfb919b2fbe6c22192b86b1ec8b27d26c40e9cf7223a.jpg",
-      "updatedAt": "2026-12-08T19:29:32.031Z",
+      "resolvedPath": "cache/content-images/603efdfb04781457ab8036bb888a0918cb01c44da3758fba1e031ded6e0b9f0b.jpg",
+      "updatedAt": "2026-12-25T14:37:50.375Z",
       "contentType": "image/jpeg",
-      "bytes": 115592
+      "bytes": 91523
     },
     "link:youtube:twitterImage": {
-      "resolvedPath": "cache/content-images/01eccf71610f488364ffdfb919b2fbe6c22192b86b1ec8b27d26c40e9cf7223a.jpg",
-      "updatedAt": "2026-12-08T19:29:32.059Z",
+      "resolvedPath": "cache/content-images/603efdfb04781457ab8036bb888a0918cb01c44da3758fba1e031ded6e0b9f0b.jpg",
+      "updatedAt": "2026-12-25T14:37:50.392Z",
       "contentType": "image/jpeg",
-      "bytes": 115592
+      "bytes": 91523
     },
     "link:conduit-open-bazaar-youtube:image": {
       "resolvedPath": "cache/content-images/fa3b4ae62c6e3713980b2767027ba95309ec62357d6b202d4fd22afff08b9544.jpg",

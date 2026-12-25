@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:43:58.565Z",
+  "generatedAt": "2026-12-25T14:37:24.903Z",
   "links": {
     "home-bitcoin-black-sheep": {
       "metadata": {
@@ -118,8 +118,8 @@
         "twitterImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "sourceLabel": "altairtech.io",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-22T14:43:55.741Z"
+        "enrichmentReason": "public_cache",
+        "enrichedAt": "2026-12-07T04:31:32.991Z"
       },
       "referral": {
         "kind": "affiliate",
@@ -233,15 +233,15 @@
       "metadata": {
         "title": "The Bitcoin Nova Podcast",
         "description": "Welcome to The Bitcoin Nova! I’m Staci. If you’re curious about a future where you have more ownership over your money, your identity, and your business, joi...",
-        "image": "https://yt3.googleusercontent.com/jn0rIj9kpHfpJ_knu17YJE4p_1fbneD-YJZnQiFhenzPQiRbeJ6fGtNl9Lvl5m5_y6uX9S7Q=s900-c-k-c0x00ffffff-no-rj",
-        "ogImage": "https://yt3.googleusercontent.com/jn0rIj9kpHfpJ_knu17YJE4p_1fbneD-YJZnQiFhenzPQiRbeJ6fGtNl9Lvl5m5_y6uX9S7Q=s900-c-k-c0x00ffffff-no-rj",
-        "twitterImage": "https://yt3.googleusercontent.com/jn0rIj9kpHfpJ_knu17YJE4p_1fbneD-YJZnQiFhenzPQiRbeJ6fGtNl9Lvl5m5_y6uX9S7Q=s900-c-k-c0x00ffffff-no-rj",
+        "image": "https://yt3.googleusercontent.com/53GVfxYpfoDJTiqwytOZCtQz3Z_gD7j-Bwa_uaEAuP4J0JUQUHtn9IBZ8Kw951R7o9lPdSpFxvw=s900-c-k-c0x00ffffff-no-rj",
+        "ogImage": "https://yt3.googleusercontent.com/53GVfxYpfoDJTiqwytOZCtQz3Z_gD7j-Bwa_uaEAuP4J0JUQUHtn9IBZ8Kw951R7o9lPdSpFxvw=s900-c-k-c0x00ffffff-no-rj",
+        "twitterImage": "https://yt3.googleusercontent.com/53GVfxYpfoDJTiqwytOZCtQz3Z_gD7j-Bwa_uaEAuP4J0JUQUHtn9IBZ8Kw951R7o9lPdSpFxvw=s900-c-k-c0x00ffffff-no-rj",
         "handle": "thebitcoinnova",
         "sourceLabel": "youtube.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-12-21T16:29:07.016Z",
-        "profileImage": "https://yt3.googleusercontent.com/jn0rIj9kpHfpJ_knu17YJE4p_1fbneD-YJZnQiFhenzPQiRbeJ6fGtNl9Lvl5m5_y6uX9S7Q=s900-c-k-c0x00ffffff-no-rj",
+        "enrichedAt": "2026-12-25T14:26:39.788Z",
+        "profileImage": "https://yt3.googleusercontent.com/53GVfxYpfoDJTiqwytOZCtQz3Z_gD7j-Bwa_uaEAuP4J0JUQUHtn9IBZ8Kw951R7o9lPdSpFxvw=s900-c-k-c0x00ffffff-no-rj",
         "subscribersCount": 40600,
         "subscribersCountRaw": "40.6K subscribers"
       }
