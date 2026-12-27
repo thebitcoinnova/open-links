@@ -14,7 +14,7 @@
         "twitterImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "sourceLabel": "altairtech.io"
       },
-      "lastModified": "Sat, 26 Dec 2026 12:32:40 GMT"
+      "lastModified": "Sun, 27 Dec 2026 14:06:45 GMT"
     },
     "bitcoin-sovryn": {
       "linkId": "bitcoin-sovryn",
@@ -27,7 +27,7 @@
         "image": "https://bitcoinsovryn.com/cdn/shop/files/Logo_BitcoinSovryn_HeadBanner.png?v=1785658247&width=500",
         "sourceLabel": "bitcoinsovryn.com"
       },
-      "etag": "\"sfr:computation:v2:b44d594200c51de3ca0547c7496ff70ccfaada4edaaf1e30d5b4f11889b49219:d70d21e035decb17d24eb03e2429c9c0\""
+      "etag": "\"sfr:computation:v2:d522cb2a06ad48893634bd5bb41b54020198daa7f8a5349fe9452ff5f7f18902:596e1bed389e960bc4a920d729872c12\""
     },
     "club-orange": {
       "linkId": "club-orange",
@@ -139,7 +139,7 @@
       "linkId": "nostr",
       "sourceUrl": "https://primal.net/p/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr",
       "capturedAt": "2026-12-07T05:16:00.000Z",
-      "updatedAt": "2026-12-24T14:43:41.972Z",
+      "updatedAt": "2026-12-27T14:18:41.505Z",
       "metadata": {
         "title": "Staci",
         "description": "NIP-05 staci@conduit.market",
@@ -148,8 +148,8 @@
         "handle": "staci",
         "sourceLabel": "primal.net",
         "profileImage": "/profile-photos/staci-nostr.jpg",
-        "followersCount": 680,
-        "followersCountRaw": "680 followers",
+        "followersCount": 681,
+        "followersCountRaw": "681 followers",
         "followingCount": 1448,
         "followingCountRaw": "1,448 following"
       }
@@ -234,7 +234,7 @@
         "followingCount": 688,
         "followingCountRaw": "688 Following"
       },
-      "lastModified": "Sat, 26 Dec 2026 13:54:44 GMT"
+      "lastModified": "Sun, 27 Dec 2026 14:08:28 GMT"
     },
     "the-bitcoin-way": {
       "linkId": "the-bitcoin-way",
@@ -249,7 +249,7 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com"
       },
-      "lastModified": "Fri, 25 Dec 2026 14:26:59 GMT"
+      "lastModified": "Sun, 27 Dec 2026 14:08:26 GMT"
     },
     "x": {
       "linkId": "x",
@@ -268,7 +268,7 @@
         "followingCount": 4717,
         "followingCountRaw": "4,717 Following"
       },
-      "lastModified": "Sat, 26 Dec 2026 13:54:44 GMT"
+      "lastModified": "Sun, 27 Dec 2026 14:08:29 GMT"
     },
     "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno": {
       "linkId": "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno",
