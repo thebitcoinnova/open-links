@@ -14,7 +14,7 @@
         "twitterImage": "https://altairtech.io/wp-content/uploads/2022/07/1648917687084.jpg",
         "sourceLabel": "altairtech.io"
       },
-      "lastModified": "Fri, 01 Jan 2027 15:27:40 GMT"
+      "lastModified": "Sat, 02 Jan 2027 14:12:07 GMT"
     },
     "bitcoin-sovryn": {
       "linkId": "bitcoin-sovryn",
@@ -27,7 +27,7 @@
         "image": "https://bitcoinsovryn.com/cdn/shop/files/Logo_BitcoinSovryn_HeadBanner.png?v=1785658247&width=500",
         "sourceLabel": "bitcoinsovryn.com"
       },
-      "etag": "\"sfr:computation:v2:780c33659eb5646501c695b276ccd6b1d8095578d6ef95a62a7cac782167853d:c2ac776038f42f27868b5d0b37a556c0\""
+      "etag": "\"sfr:computation:v2:08b4c5c9a65a0fe2b3bf3aa53036127464c4666a37b87b89dc3f6535497f7aca:d29430fe2170d4d577f14bff3739d6c3\""
     },
     "club-orange": {
       "linkId": "club-orange",
@@ -43,7 +43,7 @@
         "sourceLabel": "signup.cluborange.org",
         "profileImage": "https://cluborange.org/images/og/bitcoin-social-layer.jpg"
       },
-      "etag": "\"9v4ju8t0v11drf\"",
+      "etag": "\"ynxi7icokh1dq8\"",
       "lastModified": "Tue, 06 Oct 2026 13:49:38 GMT"
     },
     "conduit": {
@@ -139,7 +139,7 @@
       "linkId": "nostr",
       "sourceUrl": "https://primal.net/p/npub1tan2cwtf8s7zxvck79qllzaa7smy03y9ftd50gk6jnag2htnslssyfhjmr",
       "capturedAt": "2026-12-07T05:16:00.000Z",
-      "updatedAt": "2027-01-01T15:31:33.015Z",
+      "updatedAt": "2027-01-02T14:22:20.510Z",
       "metadata": {
         "title": "Staci",
         "description": "NIP-05 staci@conduit.market",
@@ -148,10 +148,10 @@
         "handle": "staci",
         "sourceLabel": "primal.net",
         "profileImage": "/profile-photos/staci-nostr.jpg",
-        "followersCount": 685,
-        "followersCountRaw": "685 followers",
-        "followingCount": 1073,
-        "followingCountRaw": "1,073 following"
+        "followersCount": 686,
+        "followersCountRaw": "686 followers",
+        "followingCount": 1072,
+        "followingCountRaw": "1,072 following"
       }
     },
     "rumble": {
@@ -234,7 +234,7 @@
         "followingCount": 701,
         "followingCountRaw": "701 Following"
       },
-      "lastModified": "Fri, 01 Jan 2027 15:30:26 GMT"
+      "lastModified": "Sat, 02 Jan 2027 14:12:09 GMT"
     },
     "the-bitcoin-way": {
       "linkId": "the-bitcoin-way",
@@ -249,7 +249,7 @@
         "twitterImage": "https://cdn.prod.website-files.com/671a74f2583a01a80b2c4c13/691b3b0f5b25c0df5f70d4bf_Partner%20Headshots.avif",
         "sourceLabel": "thebitcoinway.com"
       },
-      "lastModified": "Wed, 30 Dec 2026 14:49:39 GMT"
+      "lastModified": "Sat, 02 Jan 2027 14:12:05 GMT"
     },
     "x": {
       "linkId": "x",
@@ -268,7 +268,7 @@
         "followingCount": 4749,
         "followingCountRaw": "4,749 Following"
       },
-      "lastModified": "Fri, 01 Jan 2027 15:30:26 GMT"
+      "lastModified": "Sat, 02 Jan 2027 14:12:09 GMT"
     },
     "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno": {
       "linkId": "xstaci-sweet-biddi-beats-by-thebitcoinnova-suno",
